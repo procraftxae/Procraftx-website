@@ -35,7 +35,11 @@ module.exports = [
     bookingOptions: [{ en: "Custom Furniture Build", ar: "تفصيل الأثاث المخصص" }],
     bookingOrder: 9,
     images: [
-      { src: "assets/images/furniture-design-build-service.jpg", alt: { en: "Carpenter building a custom wooden furniture piece", ar: "نجار يصنع قطعة أثاث خشبية مخصصة" } }
+      { src: "assets/images/furniture-design-build-1.jpg", alt: { en: "Carpenter carving a custom wooden picture frame in a furniture workshop", ar: "نجار ينحت إطار صورة خشبي مخصص في ورشة أثاث" } },
+      { src: "assets/images/furniture-design-build-2.jpg", alt: { en: "Team of carpenters building custom furniture pieces across workstations in a workshop", ar: "فريق نجارين يصنعون قطع أثاث مخصصة على محطات عمل متعددة في الورشة" } },
+      { src: "assets/images/furniture-design-build-3.jpg", alt: { en: "Two carpenters sanding and finishing a custom wood tabletop", ar: "نجاران يصنفران ويشطّبان سطح طاولة خشبية مخصصة" } },
+      { src: "assets/images/furniture-design-build-4.jpg", alt: { en: "Carpenter shaping a wooden chair leg by hand", ar: "نجار يشكّل رجل كرسي خشبية يدويًا" } },
+      { src: "assets/images/furniture-design-build-5.jpg", alt: { en: "Carpenter measuring a custom-built wooden bedside table", ar: "نجار يقيس طاولة جانبية خشبية مصنوعة حسب الطلب" } }
     ],
     h3: { en: "Custom Furniture Build", ar: "تفصيل الأثاث المخصص" },
     shortDesc: { en: "Bespoke wardrobes, TV units, and cabinetry designed, built, and installed to fit your space — transparent pricing, 100% guarantee.", ar: "خزائن ووحدات تلفزيون وخزائن مطبخ تُصمَّم وتُصنَّع وتُركَّب لتناسب مساحتك — تسعير شفاف وضمان 100%." },
