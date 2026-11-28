@@ -86,8 +86,8 @@ module.exports = {
       services: [
         {
           id: "furniture-design",
-          img: "assets/images/furniture-design-build-5.jpg",
-          alt: { en: "Carpenter measuring a custom-built wooden bedside table", ar: "نجار يقيس طاولة جانبية خشبية مصنوعة حسب الطلب" },
+          img: "assets/images/furniture-design-build-service.jpg",
+          alt: { en: "Carpenter building a custom wooden furniture piece", ar: "نجار يصنع قطعة أثاث خشبية مخصصة" },
           name: { en: "Furniture Design", ar: "تصميم الأثاث" },
           desc: { en: "Concept sketches, 3D visuals, and material selection for custom pieces.", ar: "رسومات مفاهيمية، تصورات ثلاثية الأبعاد، واختيار مواد للقطع المخصصة." }
         },
