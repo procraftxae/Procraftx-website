@@ -167,18 +167,14 @@
   .hero-video-toggle svg{width:16px;height:16px;}
   html[dir="rtl"] .hero-video-toggle{right:auto;left:24px;}
 
-  /* compact video banner reused on every non-homepage page (detail, faq,
-     guide, privacy, portfolio) — same clip/poster as the homepage hero,
-     just short and without a text overlay, so it reads as a quick "we do
-     more than this one page" visual signal rather than competing with
-     the page's own H1/content for attention. */
-  .mini-hero{position:relative;width:100%;height:280px;overflow:hidden;background:var(--bg-soft);}
-  /* contain, not cover — matches .hero-video's own treatment. At very wide
-     viewports this short a box is far flatter than the video's 16:9 source,
-     so cover was cropping out more than half the scene (heads/feet gone);
-     contain always shows the whole frame, letterboxed instead of cropped. */
-  .mini-hero-video{width:100%;height:100%;object-fit:contain;display:block;}
-  @media (max-width:720px){.mini-hero{height:160px;}}
+  /* full-size hero video reused on every non-homepage page (detail, faq,
+     guide, privacy, portfolio) — identical .hero treatment/height to the
+     homepage so it reads as the same premium full-bleed moment on every
+     page, just without the homepage's text overlay (no hero-content,
+     hero-chips, or trust-float on these pages — the page's own
+     breadcrumb/H1 follows immediately after). No dark gradient either,
+     since there's no overlaid text here to protect contrast for. */
+  .hero-inner .bg::after{display:none;}
 
   .trust-float{position:relative;z-index:3;margin-top:-64px;}
   .trust-card{
