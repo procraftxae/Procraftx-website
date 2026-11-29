@@ -197,7 +197,7 @@
   .section-head .eyebrow::after, #about .eyebrow::after{
     content:"";display:block;width:44px;height:1.5px;background:var(--red);border-radius:2px;margin:10px auto 0;
   }
-  .section-head h1, .section-head h2{font-size:clamp(30px,3.8vw,44px);}
+  .section-head h1, .section-head h2{font-size:clamp(24px,2.8vw,34px);}
   #services .section-head h2{font-size:26px;}
   .section-head p{color:var(--ink);margin-top:14px;font-size:16px;}
   #services .section-head p{font-size:20px;}
