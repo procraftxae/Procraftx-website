@@ -72,6 +72,7 @@ permalink: "{% if page.lang == 'ar' %}ar/{{ page.topic.id }}.html{% else %}{{ pa
       <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">{{ site.detailPage.breadcrumbHome[lang] | safe }}</a> / {% if parentCat %}<a href="{{ parentCat.id }}.html">{{ parentCat.h3[lang] | safe }}</a> / {% endif %}<span>{{ topic.h3[lang] | safe }}</span></nav>
       <span class="eyebrow">{{ topic.h3[lang] | safe }}</span>
       <h1>{{ content.h1[lang] | safe }}</h1>
+      <a href="index.html#specialties" class="detail-breadth-badge">{{ site.detailPage.breadthBadge[lang] | safe }} <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
     </div>
 
     {% if content.guideLink %}

@@ -453,6 +453,21 @@
   .breadcrumb a{color:var(--muted);text-decoration:underline;}
   .breadcrumb a:hover{color:var(--red);}
 
+  /* quick, low-cost "we do more than this" signal on service pages — a
+     visitor who landed on one service shouldn't need to read past the
+     fold to realize there's a wider catalog; see the detail-related list
+     further down the page for the fuller version of this same link. */
+  .detail-breadth-badge{
+    display:inline-flex;align-items:center;gap:6px;margin-top:14px;
+    font-family:'Montserrat',sans-serif;font-weight:600;font-size:13px;letter-spacing:0.02em;
+    color:var(--muted);border:1px solid var(--line);border-radius:100px;
+    padding:7px 16px;transition:border-color .2s ease,color .2s ease;
+  }
+  .detail-breadth-badge svg{width:12px;height:12px;stroke:currentColor;transition:transform .2s ease;}
+  .detail-breadth-badge:hover{border-color:var(--red);color:var(--red);}
+  .detail-breadth-badge:hover svg{transform:translateX(4px);}
+  html[dir="rtl"] .detail-breadth-badge:hover svg{transform:translateX(-4px);}
+
   .detail-media{margin-bottom:48px;}
   .detail-media .thumb{position:relative;height:420px;border-radius:20px;overflow:hidden;box-shadow:var(--card-shadow);}
 
