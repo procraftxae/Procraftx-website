@@ -1,0 +1,9 @@
+<div class="mini-hero">
+  <video class="mini-hero-video" id="heroVideo" autoplay muted loop playsinline preload="auto" disablePictureInPicture disableRemotePlayback width="1280" height="720" poster="{{ '../' if isAr }}assets/images/service-promo-poster.jpg" aria-label="{{ site.hero.videoAriaLabel[lang] | safe }}">
+    <source src="{{ '../assets/hero-workers.mp4' if isAr else 'assets/hero-workers.mp4' }}" type="video/mp4">
+  </video>
+  <button type="button" id="heroVideoToggle" class="hero-video-toggle" aria-pressed="false" aria-label="{{ site.hero.pauseVideo[lang] | safe }}" data-pause-label="{{ site.hero.pauseVideo[lang] | safe }}" data-play-label="{{ site.hero.playVideo[lang] | safe }}">
+    <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14"/><rect x="14" y="5" width="4" height="14"/></svg>
+    <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor" style="display:none"><path d="M8 5v14l11-7z"/></svg>
+  </button>
+</div>
