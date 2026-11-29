@@ -8,7 +8,7 @@
 {% set specialtiesHref = "#specialties" if not offHome else "index.html#specialties" %}
 <header>
   <nav>
-    <a class="logo" href="{{ logoHref }}">{{ "PROCRAFTX" if lang == "en" else "بروكرافتكس" }}</a>
+    <a class="logo" href="{{ logoHref }}"><img src="{{ '../' if isAr }}assets/images/logos/procraftx-logo-transparent-dark.png" alt="Procraftx" class="logo-img-nav"></a>
     <ul class="nav-links" id="navLinks">
       <li><a href="{{ specialtiesHref }}">{{ site.nav.specialties[lang] | safe }}</a></li>
       <li><a href="{{ servicesHref }}">{{ site.nav.services[lang] | safe }}</a></li>

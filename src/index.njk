@@ -31,13 +31,13 @@ permalink: "{% if lang == 'ar' %}ar/index.html{% else %}index.html{% endif %}"
 <meta property="og:title" content="{{ pages.index.ogTitle[lang] | safe }}">
 <meta property="og:description" content="{{ pages.index.ogDescription[lang] | safe }}">
 <meta property="og:url" content="https://www.procraftx.ae/{{ 'ar/' if isAr }}">
-<meta property="og:image" content="https://www.procraftx.ae/assets/images/service-promo-poster.jpg">
+<meta property="og:image" content="https://www.procraftx.ae/assets/images/logos/procraftx-google-ads-1200.png">
 <meta property="og:locale" content="{{ 'ar_AE' if isAr else 'en_AE' }}">
 <meta property="og:locale:alternate" content="{{ 'en_AE' if isAr else 'ar_AE' }}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{ pages.index.ogTitle[lang] | safe }}">
 <meta name="twitter:description" content="{{ pages.index.twitterDescription[lang] | safe }}">
-<meta name="twitter:image" content="https://www.procraftx.ae/assets/images/service-promo-poster.jpg">
+<meta name="twitter:image" content="https://www.procraftx.ae/assets/images/logos/procraftx-google-ads-1200.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
@@ -73,10 +73,10 @@ permalink: "{% if lang == 'ar' %}ar/index.html{% else %}index.html{% endif %}"
   </div>
   <div class="wrap hero-content">
     <span class="eyebrow">{{ site.hero.eyebrow[lang] | safe }}</span>
-    <h1>{{ site.hero.h1_main[lang] | safe }} <span>{{ site.hero.h1_span[lang] | safe }}</span></h1>
+    <h1>{{ site.hero.h1[lang] | safe }}</h1>
     <p>{{ site.hero.lead[lang] | safe }}</p>
     <div class="hero-ctas">
-      <a href="#contact" class="btn btn-outline">{{ site.hero.ctaBook[lang] | safe }}</a>
+      <a href="#contact" class="btn btn-black">{{ site.hero.ctaBook[lang] | safe }}</a>
       <a href="#specialties" class="btn btn-outline">{{ site.hero.ctaSee[lang] | safe }}</a>
     </div>
   </div>

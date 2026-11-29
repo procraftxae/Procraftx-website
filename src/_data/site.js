@@ -30,11 +30,10 @@ module.exports = {
 
   hero: {
     eyebrow: { en: "Licensed · Insured · 9 specialties, 11 services", ar: "مرخّص · مؤمَّن · 9 تخصصات، 11 خدمة" },
-    h1_main: { en: "Interior Design &amp; Home Maintenance.", ar: "تصميم داخلي وصيانة منزلية." },
-    h1_span: { en: "And more.", ar: "وأكثر." },
+    h1: { en: "Bespoke Interior Design, Custom Furniture &amp; Complete Home Solutions.", ar: "تصميم داخلي فاخر، أثاث مفصّل، وحلول متكاملة لمنزلك." },
     lead: {
-      en: "Interior design, custom majlis, swimming pools, and landscaping — plus core home maintenance, furniture care, and deep cleaning. One trusted crew handles it all, with a clear quote before we start and a guarantee behind every job. Based in Dubai, Sharjah and Abu Dhabi.",
-      ar: "تصميم داخلي، مجالس مخصصة، مسابح سباحة، وتنسيق حدائق — بالإضافة إلى الصيانة المنزلية الأساسية والعناية بالأثاث والتنظيف العميق. فريق واحد موثوق يتولى كل شيء، بسعر واضح قبل البدء وضمان على كل عمل. مقرّنا في دبي والشارقة وأبوظبي."
+      en: "From luxury interior styling and custom-built furniture to outdoor majlis, swimming pools, and full home care. One trusted crew bringing your vision to life across Dubai, Sharjah, and Abu Dhabi — with upfront transparent pricing and a 100% guarantee.",
+      ar: "من التصميم الداخلي وتفصيل الأثاث والمفروشات حسب الطلب، إلى تنفيذ المجالس الخارجية، المسابح، وأعمال الصيانة الشاملة. فريق واحد موثوق في دبي والشارقة وأبوظبي، بتسعير واضح مسبقاً وضمان 100% على جميع الأعمال."
     },
     ctaBook: { en: "Book a Free Visit", ar: "احجز زيارة مجانية" },
     ctaSee: { en: "See Specialties &amp; Services", ar: "استعرض التخصصات والخدمات" },

@@ -11,7 +11,7 @@ permalink: "{% if page.lang == 'ar' %}ar/{{ page.topic.id }}.html{% else %}{{ pa
 {%- from "contact-section.njk" import section as contactSection -%}
 {%- from "service-card.njk" import card as serviceCard -%}
 {%- set isAr = lang == "ar" -%}
-{%- set ogImage = "https://www.procraftx.ae/" + topic.images[0].src if topic.images.length else "https://www.procraftx.ae/assets/images/service-promo-poster.jpg" -%}
+{%- set ogImage = "https://www.procraftx.ae/" + topic.images[0].src if topic.images.length else "https://www.procraftx.ae/assets/images/logos/procraftx-google-ads-1200.png" -%}
 <!DOCTYPE html>
 <html lang="{{ lang }}"{{ ' dir="rtl"' | safe if isAr }}>
 <head>
