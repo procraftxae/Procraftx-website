@@ -148,10 +148,10 @@ module.exports = [
     ],
     bookingOrder: 3,
     images: [
-      { src: "assets/images/door-window-1.jpg", alt: { en: "Showroom display of custom wood doors and arched windows", ar: "عرض صالة معرض لأبواب خشبية مخصصة ونوافذ مقوسة" } },
-      { src: "assets/images/door-window-2.jpg", alt: { en: "Showroom display of custom doors in multiple colors alongside window samples", ar: "عرض صالة معرض لأبواب مخصصة بألوان متعددة مع عينات نوافذ" } },
-      { src: "assets/images/door-window-3.jpg", alt: { en: "Showroom display of doors, an arched double door, and window frame samples", ar: "عرض صالة معرض لأبواب وباب مزدوج مقوس وعينات إطارات نوافذ" } },
-      { src: "assets/images/door-window-4.jpg", alt: { en: "Showroom display of wood doors, an arched window, and shutter samples", ar: "عرض صالة معرض لأبواب خشبية ونافذة مقوسة وعينات ستائر خشبية" } },
+      { src: "assets/images/door-window-1.jpg", alt: { en: "Custom window with ornate moulded surround on a wood-clad exterior", ar: "نافذة مخصصة بإطار مزخرف على واجهة خارجية مكسوة بالخشب" } },
+      { src: "assets/images/door-window-2.jpg", alt: { en: "Custom window with carved wood trim on a natural stone facade", ar: "نافذة مخصصة بإطار خشبي منحوت على واجهة حجرية طبيعية" } },
+      { src: "assets/images/door-window-3.jpg", alt: { en: "Custom glass entrance doors opening into a lobby", ar: "أبواب زجاجية مخصصة للمدخل تفتح على صالة استقبال" } },
+      { src: "assets/images/door-window-4.jpg", alt: { en: "Custom interior windows overlooking a garden", ar: "نوافذ داخلية مخصصة تطل على حديقة" } },
       { src: "assets/images/door-window-5.jpg", alt: { en: "Installed aluminium door and window system opening onto a garden", ar: "نظام أبواب ونوافذ ألمنيوم مُركّب يفتح على حديقة" } }
     ],
     h3: { en: "Custom Doors &amp; Windows", ar: "الأبواب والنوافذ المخصصة" },
