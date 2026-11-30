@@ -615,7 +615,7 @@
   }
   .footer-social a:hover{background:var(--red);border-color:var(--red);}
   .footer-social svg{width:17px;height:17px;stroke:#fff;}
-  .footer-col h4{
+  .footer-col h3{
     font-family:'Montserrat',sans-serif;font-weight:600;font-size:13px;letter-spacing:0.12em;
     text-transform:uppercase;color:#fff;margin-bottom:16px;
   }

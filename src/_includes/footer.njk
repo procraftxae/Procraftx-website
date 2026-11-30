@@ -19,7 +19,7 @@
     </div>
 
     <div class="footer-col">
-      <h4>{{ site.footer.quickLinksTitle[lang] | safe }}</h4>
+      <h3>{{ site.footer.quickLinksTitle[lang] | safe }}</h3>
       <ul>
         <li><a href="{{ specialtiesHref }}">{{ site.nav.specialties[lang] | safe }}</a></li>
         <li><a href="{{ servicesHref }}">{{ site.nav.services[lang] | safe }}</a></li>
@@ -31,7 +31,7 @@
     </div>
 
     <div class="footer-col">
-      <h4>{{ site.footer.servicesTitle[lang] | safe }}</h4>
+      <h3>{{ site.footer.servicesTitle[lang] | safe }}</h3>
       <ul>
         {% for cat in services.categories %}
         <li><a href="{{ cat.id }}.html">{{ cat.title[lang] | safe }}</a></li>
@@ -40,7 +40,7 @@
     </div>
 
     <div class="footer-col">
-      <h4>{{ site.footer.specialtiesTitle[lang] | safe }}</h4>
+      <h3>{{ site.footer.specialtiesTitle[lang] | safe }}</h3>
       <ul>
         {% for sp in specialties %}
         <li><a href="{{ sp.id }}.html">{{ sp.h3[lang] | safe }}</a></li>
@@ -49,7 +49,7 @@
     </div>
 
     <div class="footer-col footer-contact">
-      <h4>{{ site.footer.contactTitle[lang] | safe }}</h4>
+      <h3>{{ site.footer.contactTitle[lang] | safe }}</h3>
       <ul>
         <li><a href="tel:{{ site.business.phone }}" dir="ltr">{{ site.business.phoneDisplay }}</a></li>
         <li><a href="mailto:{{ site.business.email }}">{{ site.business.email }}</a></li>
