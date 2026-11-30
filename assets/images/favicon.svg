@@ -1,7 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
-  <rect width="512" height="512" rx="112" fill="#0B0B0B"/>
-  <g transform="rotate(-16 330 256) skewX(-8)">
-    <rect x="276" y="186" width="120" height="140" rx="6" fill="#DC291E"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="CRAFTX">
+  <title>CRAFTX</title>
+  <rect width="1024" height="1024" rx="184" fill="#0B0B0B"/>
+  <g transform="translate(212.58 647.09) scale(0.38486)">
+    <path d="M386 -710Q511 -710 600.0 -644.0Q689 -578 719 -464H531Q510 -508 471.5 -531.0Q433 -554 384 -554Q305 -554 256.0 -499.0Q207 -444 207 -352Q207 -260 256.0 -205.0Q305 -150 384 -150Q433 -150 471.5 -173.0Q510 -196 531 -240H719Q689 -126 600.0 -60.5Q511 5 386 5Q284 5 203.5 -40.5Q123 -86 78.0 -167.0Q33 -248 33 -352Q33 -456 78.0 -537.5Q123 -619 203.5 -664.5Q284 -710 386 -710Z" fill="#FFFFFF"/>
+    <path d="M1329.2 0 L1523.0 0 L1049.8 -702.0 L856.0 -702.0 Z" fill="#FFFFFF"/>
+    <path d="M856.0 0 L1049.8 0 L1523.0 -702.0 L1329.2 -702.0 Z" fill="#DC291E"/>
   </g>
-  <text x="256" y="328" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="240" fill="#FFFFFF">PX</text>
 </svg>

@@ -11,7 +11,7 @@ permalink: "{% if page.lang == 'ar' %}ar/{{ page.topic.id }}.html{% else %}{{ pa
 {%- from "contact-section.njk" import section as contactSection -%}
 {%- from "service-card.njk" import card as serviceCard -%}
 {%- set isAr = lang == "ar" -%}
-{%- set ogImage = "https://www.craftxhome.com/" + topic.images[0].src if topic.images.length else "https://www.craftxhome.com/assets/images/logos/procraftx-google-ads-1200.png" -%}
+{%- set ogImage = "https://www.craftxhome.com/" + topic.images[0].src if topic.images.length else "https://www.craftxhome.com/assets/images/logos/craftx-home-google-ads-1200.png" -%}
 <!DOCTYPE html>
 <html lang="{{ lang }}"{{ ' dir="rtl"' | safe if isAr }}>
 <head>

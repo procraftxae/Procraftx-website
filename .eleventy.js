@@ -119,7 +119,7 @@ module.exports = function (eleventyConfig) {
       description: deEnt(p.jsonLdDescription[lang]),
       url: lang === "ar" ? "https://www.craftxhome.com/ar/" : "https://www.craftxhome.com/",
       image: "https://www.craftxhome.com/assets/images/service-promo-poster.jpg",
-      logo: "https://www.craftxhome.com/assets/images/logo.png",
+      logo: "https://www.craftxhome.com/assets/images/logos/craftx-home-google-ads-1200.png",
       telephone: siteData.business.phone,
       email: siteData.business.email,
       address: { "@type": "PostalAddress", addressLocality: "Dubai", addressCountry: "AE" },
