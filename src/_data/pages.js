@@ -1,11 +1,11 @@
 module.exports = {
   index: {
-    title: { en: "Interior Design &amp; Home Maintenance Dubai, Sharjah &amp; Abu Dhabi | Procraftx", ar: "تصميم داخلي وصيانة منزلية دبي والشارقة وأبوظبي | بروكرافتكس" },
+    title: { en: "Interior Design &amp; Home Maintenance Dubai, Sharjah &amp; Abu Dhabi | CraftX Home", ar: "تصميم داخلي وصيانة منزلية دبي والشارقة وأبوظبي | CraftX Home" },
     description: {
       en: "Interior design, renovation, custom majlis, pools &amp; more — transparent pricing, 100% guarantee. Home specialties in Dubai, Sharjah &amp; Abu Dhabi. Call 050 791 7075.",
       ar: "تصميم داخلي، تجديد، مجالس مخصصة، مسابح والمزيد — تسعير شفاف وضمان 100%. تخصصات منزلية في دبي والشارقة وأبوظبي. اتصل 050 791 7075."
     },
-    ogTitle: { en: "Interior Design, Renovation &amp; Home Specialties | Procraftx", ar: "تصميم داخلي وتجديد وتخصصات منزلية | بروكرافتكس" },
+    ogTitle: { en: "Interior Design, Renovation &amp; Home Specialties | CraftX Home", ar: "تصميم داخلي وتجديد وتخصصات منزلية | CraftX Home" },
     ogDescription: {
       en: "Interior design, majlis construction, pools, landscaping &amp; more — plus core home maintenance and furniture care. Based in Dubai, Sharjah and Abu Dhabi. Transparent pricing, 100% guarantee.",
       ar: "تصميم داخلي، إنشاء مجالس، مسابح، تنسيق حدائق والمزيد — بالإضافة إلى الصيانة المنزلية والعناية بالأثاث. مقرّنا في دبي والشارقة وأبوظبي. تسعير شفاف، وضمان 100%."
@@ -18,18 +18,18 @@ module.exports = {
       en: "Interior design, outdoor majlis construction, car garage construction, custom door &amp; window installation, custom glass work, residential window tinting, swimming pool construction, and gardening &amp; irrigation, plus AC, plumbing, electrical, handyman, furniture care, and deep cleaning &amp; sanitization services.",
       ar: "تصميم داخلي، إنشاء مجالس خارجية، إنشاء كراجات سيارات، تصميم وتركيب أبواب ونوافذ مخصصة، أعمال زجاج مخصصة، تظليل نوافذ سكنية، إنشاء حمامات سباحة، وخدمات تنسيق حدائق وري، بالإضافة إلى صيانة تكييف، سباكة، كهرباء، أعمال صيانة عامة، عناية بالأثاث، وتنظيف عميق وتعقيم."
     },
-    jsonLdCatalogName: { en: "Procraftx Services", ar: "خدمات بروكرافتكس" }
+    jsonLdCatalogName: { en: "CraftX Home Services", ar: "خدمات CraftX Home" }
   },
   faq: {
-    title: { en: "FAQ — AC, Plumbing &amp; Home Repairs Dubai | Procraftx", ar: "الأسئلة الشائعة — صيانة تكييف وسباكة ومنازل دبي | بروكرافتكس" },
+    title: { en: "FAQ — AC, Plumbing &amp; Home Repairs Dubai | CraftX Home", ar: "الأسئلة الشائعة — صيانة تكييف وسباكة ومنازل دبي | CraftX Home" },
     description: {
       en: "Answers on booking, pricing, licensing and our guarantee. AC, plumbing, electrical, furniture &amp; cleaning services in Dubai, Sharjah &amp; Abu Dhabi.",
       ar: "إجابات حول الحجز، الأسعار، الترخيص، وضماننا. خدمات تكييف، سباكة، كهرباء، أثاث وتنظيف في دبي والشارقة وأبوظبي."
     },
-    ogTitle: { en: "FAQ — Procraftx Home Maintenance Services", ar: "الأسئلة الشائعة — صيانة منزلية بروكرافتكس" },
+    ogTitle: { en: "FAQ — CraftX Home Maintenance Services", ar: "الأسئلة الشائعة — صيانة منزلية CraftX Home" },
     ogDescription: {
-      en: "Answers on booking, pricing, licensing, and what to expect from Procraftx. Based in Dubai, Sharjah and Abu Dhabi.",
-      ar: "إجابات حول الحجز، الأسعار، الترخيص، وما يمكن توقعه من بروكرافتكس. مقرّنا في دبي والشارقة وأبوظبي."
+      en: "Answers on booking, pricing, licensing, and what to expect from CraftX Home. Based in Dubai, Sharjah and Abu Dhabi.",
+      ar: "إجابات حول الحجز، الأسعار، الترخيص، وما يمكن توقعه من CraftX Home. مقرّنا في دبي والشارقة وأبوظبي."
     },
     twitterDescription: {
       en: "Based in Dubai, Sharjah and Abu Dhabi.",
@@ -51,19 +51,19 @@ module.exports = {
     closingBook: { en: "Book a Visit", ar: "احجز زيارة" }
   },
   privacy: {
-    title: { en: "Privacy Policy | Procraftx", ar: "سياسة الخصوصية | بروكرافتكس" },
+    title: { en: "Privacy Policy | CraftX Home", ar: "سياسة الخصوصية | CraftX Home" },
     description: {
-      en: "How Procraftx collects, uses and protects your information when you book a visit or browse our site.",
-      ar: "كيف تجمع بروكرافتكس معلوماتك وتستخدمها وتحميها عند حجز زيارة أو تصفح موقعنا."
+      en: "How CraftX Home collects, uses and protects your information when you book a visit or browse our site.",
+      ar: "كيف تجمع CraftX Home معلوماتك وتستخدمها وتحميها عند حجز زيارة أو تصفح موقعنا."
     },
-    ogTitle: { en: "Privacy Policy | Procraftx", ar: "سياسة الخصوصية | بروكرافتكس" },
+    ogTitle: { en: "Privacy Policy | CraftX Home", ar: "سياسة الخصوصية | CraftX Home" },
     ogDescription: {
-      en: "How Procraftx collects, uses and protects your information.",
-      ar: "كيف تجمع بروكرافتكس معلوماتك وتستخدمها وتحميها."
+      en: "How CraftX Home collects, uses and protects your information.",
+      ar: "كيف تجمع CraftX Home معلوماتك وتستخدمها وتحميها."
     },
     twitterDescription: {
-      en: "How Procraftx collects, uses and protects your information.",
-      ar: "كيف تجمع بروكرافتكس معلوماتك وتستخدمها وتحميها."
+      en: "How CraftX Home collects, uses and protects your information.",
+      ar: "كيف تجمع CraftX Home معلوماتك وتستخدمها وتحميها."
     },
     heroEyebrow: { en: "Legal", ar: "قانوني" },
     heroH1: { en: "Privacy Policy", ar: "سياسة الخصوصية" },
@@ -72,8 +72,8 @@ module.exports = {
       {
         h2: { en: "Who we are", ar: "من نحن" },
         body: {
-          en: "Procraftx provides interior design and home maintenance services in Dubai, Sharjah and Abu Dhabi. This policy explains what information we collect through this website (procraftx.ae), how we use it, and your rights regarding it.",
-          ar: "تقدّم بروكرافتكس خدمات التصميم الداخلي والصيانة المنزلية في دبي والشارقة وأبوظبي. توضح هذه السياسة المعلومات التي نجمعها عبر هذا الموقع (procraftx.ae)، وكيف نستخدمها، وحقوقك المتعلقة بها."
+          en: "CraftX Home provides interior design and home maintenance services in Dubai, Sharjah and Abu Dhabi. This policy explains what information we collect through this website (craftxhome.com), how we use it, and your rights regarding it.",
+          ar: "تقدّم CraftX Home خدمات التصميم الداخلي والصيانة المنزلية في دبي والشارقة وأبوظبي. توضح هذه السياسة المعلومات التي نجمعها عبر هذا الموقع (craftxhome.com)، وكيف نستخدمها، وحقوقك المتعلقة بها."
         }
       },
       {
@@ -143,19 +143,19 @@ module.exports = {
   },
 
   portfolio: {
-    title: { en: "Our Work | Procraftx Projects in Dubai & Sharjah", ar: "أعمالنا | مشاريع بروكرافتكس في دبي والشارقة" },
+    title: { en: "Our Work | CraftX Home Projects in Dubai & Sharjah", ar: "أعمالنا | مشاريع CraftX Home في دبي والشارقة" },
     description: {
-      en: "Completed project photos from Procraftx — interior design, majlis, pools, landscaping, carpentry and more in Dubai, Sharjah & Abu Dhabi.",
-      ar: "صور مشاريع منجزة من بروكرافتكس — تصميم داخلي، مجالس، مسابح، تنسيق حدائق، نجارة وأكثر في دبي والشارقة وأبوظبي."
+      en: "Completed project photos from CraftX Home — interior design, majlis, pools, landscaping, carpentry and more in Dubai, Sharjah & Abu Dhabi.",
+      ar: "صور مشاريع منجزة من CraftX Home — تصميم داخلي، مجالس، مسابح، تنسيق حدائق، نجارة وأكثر في دبي والشارقة وأبوظبي."
     },
-    ogTitle: { en: "Our Work | Procraftx Projects", ar: "أعمالنا | مشاريع بروكرافتكس" },
+    ogTitle: { en: "Our Work | CraftX Home Projects", ar: "أعمالنا | مشاريع CraftX Home" },
     ogDescription: {
-      en: "Completed project photos from Procraftx in Dubai, Sharjah & Abu Dhabi.",
-      ar: "صور مشاريع منجزة من بروكرافتكس في دبي والشارقة وأبوظبي."
+      en: "Completed project photos from CraftX Home in Dubai, Sharjah & Abu Dhabi.",
+      ar: "صور مشاريع منجزة من CraftX Home في دبي والشارقة وأبوظبي."
     },
     twitterDescription: {
-      en: "Completed project photos from Procraftx in Dubai, Sharjah & Abu Dhabi.",
-      ar: "صور مشاريع منجزة من بروكرافتكس في دبي والشارقة وأبوظبي."
+      en: "Completed project photos from CraftX Home in Dubai, Sharjah & Abu Dhabi.",
+      ar: "صور مشاريع منجزة من CraftX Home في دبي والشارقة وأبوظبي."
     },
     heroEyebrow: { en: "Our Work", ar: "أعمالنا" },
     heroH1: { en: "Real Projects We've Completed", ar: "مشاريع حقيقية أنجزناها" },
@@ -173,7 +173,7 @@ module.exports = {
   poolCostGuide: {
     slug: "pool-cost-guide",
     datePublished: "2026-11-20",
-    title: { en: "Swimming Pool Cost in Dubai &amp; Sharjah (2026 Guide) | Procraftx", ar: "تكلفة بناء مسبح في دبي والشارقة (دليل 2026) | بروكرافتكس" },
+    title: { en: "Swimming Pool Cost in Dubai &amp; Sharjah (2026 Guide) | CraftX Home", ar: "تكلفة بناء مسبح في دبي والشارقة (دليل 2026) | CraftX Home" },
     description: {
       en: "What a villa swimming pool typically costs to build in Dubai and Sharjah, by pool type and size — plus what changes your exact price.",
       ar: "كم تكلفة بناء مسبح فيلا عادةً في دبي والشارقة، حسب نوع المسبح وحجمه — وما الذي يغيّر سعرك الفعلي."
@@ -194,8 +194,8 @@ module.exports = {
       {
         h2: { en: "Why there's no single answer", ar: "لماذا لا توجد إجابة واحدة" },
         body: {
-          en: "Pool cost depends on size, shape, finish, ground conditions, and site access — two villas on the same street can get very different quotes for what looks like \"the same pool.\" The ranges below reflect the general Dubai/Sharjah market as of late 2026, not a Procraftx price list. We quote every job individually after seeing the site.",
-          ar: "تعتمد تكلفة المسبح على الحجم والشكل والتشطيب وطبيعة الأرض وسهولة الوصول للموقع — فيلتان بنفس الشارع قد يحصلان على عروض أسعار مختلفة جدًا لما يبدو \"نفس المسبح\". النطاقات أدناه تعكس سوق دبي/الشارقة العام حتى أواخر 2026، وليست قائمة أسعار بروكرافتكس. نحن نقدّم عرض سعر لكل عمل على حدة بعد معاينة الموقع."
+          en: "Pool cost depends on size, shape, finish, ground conditions, and site access — two villas on the same street can get very different quotes for what looks like \"the same pool.\" The ranges below reflect the general Dubai/Sharjah market as of late 2026, not a CraftX Home price list. We quote every job individually after seeing the site.",
+          ar: "تعتمد تكلفة المسبح على الحجم والشكل والتشطيب وطبيعة الأرض وسهولة الوصول للموقع — فيلتان بنفس الشارع قد يحصلان على عروض أسعار مختلفة جدًا لما يبدو \"نفس المسبح\". النطاقات أدناه تعكس سوق دبي/الشارقة العام حتى أواخر 2026، وليست قائمة أسعار CraftX Home. نحن نقدّم عرض سعر لكل عمل على حدة بعد معاينة الموقع."
         }
       },
       {
@@ -239,7 +239,7 @@ module.exports = {
   acMaintenanceSigns: {
     slug: "ac-maintenance-signs",
     datePublished: "2026-11-20",
-    title: { en: "Signs Your AC Needs Servicing Before Summer | Procraftx", ar: "علامات تدل على حاجة مكيفك للصيانة قبل الصيف | بروكرافتكس" },
+    title: { en: "Signs Your AC Needs Servicing Before Summer | CraftX Home", ar: "علامات تدل على حاجة مكيفك للصيانة قبل الصيف | CraftX Home" },
     description: {
       en: "Practical warning signs that your AC unit needs servicing in Dubai or Sharjah, before it fails during the hot months.",
       ar: "علامات عملية تدل على حاجة مكيفك للصيانة في دبي أو الشارقة، قبل أن يتعطل خلال أشهر الصيف."

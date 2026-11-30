@@ -1,40 +1,64 @@
-# Procraftx — project context
+# CraftX Home — project context
 
 Read this before making any change. It records constraints that are **not obvious
 from reading the code** and that have already caused one silent production bug.
+
+**Rebrand note (2026-11-29):** this project was built and deployed as
+**Procraftx** on **procraftx.ae**. It has since been rebranded to **CraftX
+Home** on the new domain **craftxhome.com**; `procraftx.ae` now exists solely
+as a 301 redirect to `craftxhome.com` (configured at Vercel's domain-settings
+level, not in application code). The old brand name is deliberately kept as
+a `alternateName` in the homepage's Schema.org JSON-LD for SEO transition
+continuity — do not remove it without asking. The business email and social
+media links have **not** migrated to the new brand yet (still
+`Procraftx.ae@gmail.com` and the `Procraftx`-named social handles) — don't
+assume they match the new domain.
 
 ---
 
 ## What this project is
 
-A hand-written **static site**. There is no framework, no build step, no
-dependencies.
+An **Eleventy (11ty) + Nunjucks** static site — build-time EN/AR pagination
+(every page is rendered twice, once per `lang`, into a fully separate static
+HTML file; there is no client-side language-toggle runtime for page body
+copy). Key paths:
 
 ```
-index.html          homepage (10 service/specialty blocks)
-faq.html            FAQ page (7 groups, ~43 questions)
-styles.css          all styling (single file)
-assets/js/main.js   homepage behaviour + EN/AR dictionary
-assets/js/faq.js    FAQ behaviour + its own EN/AR dictionary
-vercel.json         security headers (incl. CSP)
+src/                 Nunjucks templates + _data (*.js) + _includes
+.eleventy.js          build config + all JSON-LD filter/shortcode logic
+scripts/patch-csp.js  auto-patches vercel.json's CSP script-src hashes on every build
+styles.css            all styling (single file, served as-is, not processed by Eleventy)
+assets/js/main.js     homepage behaviour + its own small EN/AR UI-copy dictionary
+assets/js/faq.js      FAQ behaviour + its own small EN/AR UI-copy dictionary
+vercel.json           security headers (incl. CSP) — auto-patched, don't hand-edit hashes
 .well-known/security.txt
 ```
 
-No `package.json`, no `node_modules`, no bundler. Edit files directly.
+`npm run build` (`eleventy && node scripts/patch-csp.js`) regenerates every
+root-level and `ar/*.html` file from `src/`. **Never hand-edit a generated
+`.html` file** — edit the matching `.njk` template or `_data/*.js` file and
+rebuild. (`assets/js/main.js`/`faq.js`'s EN/AR dictionaries are a separate,
+smaller runtime mechanism for UI-chrome strings only, not page body copy —
+see TRAP 2 below.)
 
-Host: **Vercel**, account `procraftxae-2417` (login: `procraftx.ae@gmail.com`),
-project `procraftx-website`. Domain **procraftx.ae** (production domain is
-actually `www.procraftx.ae` — apex 308-redirects to it). DNS at **Tasjeel**
-(no API access — DNS changes must be done by the user).
+Host: **Vercel**, account `procraftxae-2417` (login: `procraftx.ae@gmail.com`
+— unchanged by the rebrand), project `procraftx-website` (internal Vercel
+project id, kept as-is — not renamed to match the new brand). Domain
+**craftxhome.com** (production domain is `www.craftxhome.com` — apex
+redirects to it). DNS for craftxhome.com is at **GoDaddy** (no API access —
+DNS changes must be done by the user). The old domain **procraftx.ae**'s DNS
+still lives at **Tasjeel** and does **not** need to change — it still points
+at Vercel exactly as before; the 301-to-craftxhome.com redirect is handled
+entirely in Vercel's domain settings for that domain, not via DNS.
 
 **Git-connected deploys (since 2026-09-01):** this repo is pushed to
 `https://github.com/procraftxae/Procraftx-website.git` (private, branch
-`main`). Pushing to `main` triggers an automatic Vercel production deploy —
-there is no more `vercel --prod` step. Local git identity for this repo is
-set **locally** (`Procraftx` / `Procraftx.ae@gmail.com`), not globally — the
-machine's global git identity belongs to an unrelated project (ShineX) and
-must never be used here. Check with `git config user.email` (no `--global`)
-if unsure.
+`main` — repo name kept as-is, not renamed to match the new brand). Pushing
+to `main` triggers an automatic Vercel production deploy — there is no more
+`vercel --prod` step. Local git identity for this repo is set **locally**
+(`Procraftx` / `Procraftx.ae@gmail.com`), not globally — the machine's
+global git identity belongs to an unrelated project (ShineX) and must never
+be used here. Check with `git config user.email` (no `--global`) if unsure.
 
 There used to be a separate, older Vercel project (team `procraftx`, account
 `abdullahalhashmi1`, CLI-only deploys, no Git). It has been fully retired —
@@ -127,13 +151,17 @@ verifying, or the old file will appear to "not work".
 
 ### After pushing, verify against the live site
 
-Local files being right does not prove the deploy is right. **Note: `procraftx.ae`
-(apex) always 308-redirects to `www.procraftx.ae` — test paths against `www`,
-not the apex, or you'll just see the redirect.**
+Local files being right does not prove the deploy is right. **Note:
+`craftxhome.com` (apex) redirects to `www.craftxhome.com` — test paths
+against `www`, not the apex, or you'll just see the redirect. `procraftx.ae`
+(both apex and `www`) now redirects entirely to `craftxhome.com` — a 200
+from `www.procraftx.ae` instead of a redirect means the Vercel-side
+redirect config broke, not a code issue.**
 
 ```
-curl -sSI https://www.procraftx.ae/                       # 200 + headers
-curl -sS -o /dev/null -w "%{http_code}" https://www.procraftx.ae/procraftx-keywords.csv   # must be 404
+curl -sSI https://www.craftxhome.com/                       # 200 + headers
+curl -sS -o /dev/null -w "%{http_code}" https://www.craftxhome.com/procraftx-keywords.csv   # must be 404
+curl -sSI https://www.procraftx.ae/                          # should show a 301 to craftxhome.com
 ```
 
 ---
@@ -163,13 +191,26 @@ keywords.txt, procraftx-keywords.csv, rank_tracker.py
 
 ---
 
-## Security setup (all live and verified)
+## Security setup
+
+**craftxhome.com (current production domain):** DNS lives at **GoDaddy** and
+**must be changed by the user** — give exact Type/Host/Value/TTL values once
+the domain is added in Vercel's dashboard (standard values are an apex `A`
+record → `76.76.21.21` and a `www` `CNAME` → `cname.vercel-dns.com`, but
+confirm the exact values Vercel's dashboard shows after adding the domain,
+since these can change). Security hardening (CAA Let's Encrypt-only, SPF
+`v=spf1 -all`, DMARC `p=reject`, HSTS preload, `security.txt`) still needs to
+be set up on this domain — **not yet done**, unlike procraftx.ae below.
+
+**procraftx.ae (legacy, now a redirect target only):** all security hardening
+below is still live and verified, and its DNS **does not need to change** —
+it must keep resolving to Vercel exactly as before so Vercel can serve the
+301 redirect to craftxhome.com.
 
 CAA (Let's Encrypt only) · SPF `v=spf1 -all` · DMARC `p=reject` · HSTS preload
 · CSP with hashes · `www` redirects 308 → apex · security.txt
 
-DNS lives at Tasjeel and **must be changed by the user** — give exact
-Type/Host/Target/TTL values. Their panel labels the value field **"Target"**, and
+DNS lives at **Tasjeel**. Their panel labels the value field **"Target"**, and
 the root host is **`@`** (using the domain name creates a subdomain — this has
 bitten us before).
 
@@ -185,5 +226,9 @@ that it's actually being served, don't trust the panel alone.
 
 ## Watch dates
 
-- **~mid-Sept 2026** — first TLS renewal since CAA was added; confirm the padlock
-- **Aug 2027** — `security.txt` `Expires` needs refreshing
+- **~mid-Sept 2026** — first TLS renewal since CAA was added on procraftx.ae;
+  confirm the padlock
+- **Aug 2027** — procraftx.ae's `security.txt` `Expires` needs refreshing
+- **Once craftxhome.com's own CAA/HSTS is set up** — add its own watch dates
+  here (first TLS renewal, `security.txt` expiry) — not yet scheduled since
+  the hardening itself isn't done yet

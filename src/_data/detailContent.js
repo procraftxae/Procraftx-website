@@ -6,20 +6,20 @@
 module.exports = {
   "interior-design": {
     h1: { en: "Interior Design, Renovation &amp; Fit-Out Services in Dubai, Sharjah &amp; Abu Dhabi", ar: "خدمات التصميم الداخلي والتجديد والتجهيز في دبي والشارقة وأبوظبي" },
-    metaTitle: { en: "Interior Design &amp; Renovation Dubai | Procraftx", ar: "تصميم داخلي وتجديد دبي | بروكرافتكس" },
+    metaTitle: { en: "Interior Design &amp; Renovation Dubai | CraftX Home", ar: "تصميم داخلي وتجديد دبي | CraftX Home" },
     metaDescription: {
       en: "Interior design, apartment renovation &amp; full home renovation in Dubai, Sharjah &amp; Abu Dhabi — 3D visuals, custom joinery, 100% guarantee.",
       ar: "تصميم داخلي، تجديد شقق، وتجديد منازل كامل في دبي والشارقة وأبوظبي — تصورات ثلاثية الأبعاد، نجارة مخصصة، وضمان 100%."
     },
     overview: {
       en: [
-        "Interior design in Dubai and Sharjah usually means one of two things: a full home renovation — whether it's a villa or an apartment renovation, from bare shell to move-in ready — or a smaller refresh, like a studio renovation, a bedroom renovation, or updating just the majlis or kitchen, without touching the rest of the home. Procraftx handles both, and the process is the same either way: we start with a site visit to measure the space and understand how you actually use it, then move to concept development with mood boards and material samples before anything is finalized.",
+        "Interior design in Dubai and Sharjah usually means one of two things: a full home renovation — whether it's a villa or an apartment renovation, from bare shell to move-in ready — or a smaller refresh, like a studio renovation, a bedroom renovation, or updating just the majlis or kitchen, without touching the rest of the home. CraftX Home handles both, and the process is the same either way: we start with a site visit to measure the space and understand how you actually use it, then move to concept development with mood boards and material samples before anything is finalized.",
         "Once a direction is approved, we build 3D visuals so you can see lighting, furniture placement, and finishes together before committing — this is also where most clients adjust colour choices or swap a material once they see it rendered at scale, which is far cheaper to change on screen than after installation. From there, our own joinery team handles custom wardrobes, TV units, and kitchen cabinetry in-house rather than subcontracting it out, which keeps the finish consistent with the rest of the fit-out and the timeline in our control. Wall and floor finishes are planned alongside the same joinery work, not treated as an afterthought — wood, PVC, or 3D wall panels, decorative cladding, and flooring upgrades like vinyl, laminate, or feature tiling. We also work with wood-alternative (WPC), stone-alternative, and marble-alternative surfaces where a client wants the look without the cost or upkeep of the real material, and for cabinetry we use moisture-resistant board alternatives to standard chipboard, which holds up far better in this climate.",
         "What's not included: structural changes that require a civil engineer's sign-off (we'll flag this during the site visit if your project needs one and can coordinate with a structural consultant), and furniture we don't source ourselves if you'd rather bring your own pieces — we're happy to design around existing furniture instead of replacing everything.",
         "Every quote is clear and agreed before we start, and the whole project — design through fit-out — is backed by our 100% guarantee and handled by our own licensed, background-checked crew, not subcontractors."
       ],
       ar: [
-        "التصميم الداخلي في دبي والشارقة عادةً يعني أحد أمرين: تجديد منزل كامل — سواء تجديد فيلا أو تجديد شقة، من الهيكل الخام حتى الجاهزية للسكن — أو تجديد أصغر مثل تجديد استوديو أو تجديد غرفة نوم أو تحديث المجلس أو المطبخ فقط، دون المساس ببقية المنزل. بروكرافتكس تتولى الحالتين، والعملية نفسها في الحالتين: نبدأ بمعاينة الموقع لقياس المساحة وفهم كيف تستخدمها فعليًا، ثم ننتقل لتطوير الفكرة بلوحات إلهام وعينات مواد قبل اعتماد أي شيء نهائيًا.",
+        "التصميم الداخلي في دبي والشارقة عادةً يعني أحد أمرين: تجديد منزل كامل — سواء تجديد فيلا أو تجديد شقة، من الهيكل الخام حتى الجاهزية للسكن — أو تجديد أصغر مثل تجديد استوديو أو تجديد غرفة نوم أو تحديث المجلس أو المطبخ فقط، دون المساس ببقية المنزل. CraftX Home تتولى الحالتين، والعملية نفسها في الحالتين: نبدأ بمعاينة الموقع لقياس المساحة وفهم كيف تستخدمها فعليًا، ثم ننتقل لتطوير الفكرة بلوحات إلهام وعينات مواد قبل اعتماد أي شيء نهائيًا.",
         "بعد اعتماد الاتجاه العام، نُعِد تصورات ثلاثية الأبعاد لترى الإضاءة وتوزيع الأثاث والتشطيبات معًا قبل الالتزام بها — وهذه أيضًا المرحلة التي يُعدّل فيها معظم العملاء اختيار الألوان أو يستبدلون مادة ما بعد رؤيتها بحجمها الحقيقي، وهو أرخص بكثير من تغييرها بعد التركيب. بعدها يتولى فريق النجارة لدينا (بدون تعاقد من الباطن) خزائن الملابس المخصصة ووحدات التلفزيون وخزائن المطبخ، مما يحافظ على تناسق التشطيب مع بقية التجهيز ويبقي الجدول الزمني تحت سيطرتنا. تشطيبات الجدران والأرضيات تُخطَّط جنبًا إلى جنب مع نفس أعمال النجارة، وليس كفكرة لاحقة — ألواح جدران خشبية أو PVC أو ثلاثية الأبعاد، وتكسية زخرفية، وترقيات الأرضيات كالفينيل أو اللامينيت أو البلاط المميز. كما نعمل بأسطح بديل الخشب (WPC) وبديل الحجر وبديل الرخام لمن يريد المظهر نفسه دون تكلفة أو صيانة المادة الأصلية، وفي أعمال النجارة نستخدم ألواحًا مقاومة للرطوبة كبديل للشيبورد العادي، والتي تتحمل مناخنا بشكل أفضل بكثير.",
         "ما لا يشمله العمل: التعديلات الإنشائية التي تتطلب توقيع مهندس مدني (سننبهك لذلك أثناء معاينة الموقع إذا احتاج مشروعك لذلك، ويمكننا التنسيق مع استشاري إنشائي)، والأثاث الذي لا نوفره نحن إذا كنت تفضل إحضار قطعك الخاصة — يسعدنا التصميم حول أثاثك الحالي بدل استبدال كل شيء.",
         "كل عرض سعر واضح ومتفق عليه قبل البدء، والمشروع بأكمله — من التصميم حتى التجهيز — مغطى بضماننا 100% وينفذه فريقنا المرخّص والموثّق الخلفية، وليس مقاولين من الباطن."
@@ -62,7 +62,7 @@ module.exports = {
 
   "outdoor-majlis": {
     h1: { en: "Majlis Design, Construction &amp; Renovation in Dubai, Sharjah &amp; Abu Dhabi", ar: "تصميم وبناء وتجديد المجالس في دبي والشارقة وأبوظبي" },
-    metaTitle: { en: "Majlis Construction &amp; Renovation Dubai | Procraftx", ar: "بناء وتجديد المجالس دبي | بروكرافتكس" },
+    metaTitle: { en: "Majlis Construction &amp; Renovation Dubai | CraftX Home", ar: "بناء وتجديد المجالس دبي | CraftX Home" },
     metaDescription: {
       en: "Glass, traditional Arabic, and sandwich-panel majlis — designed, built &amp; maintained in Dubai, Sharjah &amp; Abu Dhabi. Transparent pricing, 100% guarantee.",
       ar: "مجالس زجاجية، عربية تقليدية، وبألواح ساندويتش — تصميم وبناء وصيانة في دبي والشارقة وأبوظبي. تسعير شفاف وضمان 100%."
@@ -108,7 +108,7 @@ module.exports = {
 
   "car-garage": {
     h1: { en: "Custom Car Garage &amp; Carport Construction in Dubai, Sharjah &amp; Abu Dhabi", ar: "إنشاء كراجات ومظلات سيارات مخصصة في دبي والشارقة وأبوظبي" },
-    metaTitle: { en: "Car Garage &amp; Carport Construction Dubai | Procraftx", ar: "إنشاء كراجات ومظلات سيارات دبي | بروكرافتكس" },
+    metaTitle: { en: "Car Garage &amp; Carport Construction Dubai | CraftX Home", ar: "إنشاء كراجات ومظلات سيارات دبي | CraftX Home" },
     metaDescription: {
       en: "Steel, aluminum &amp; sandwich-panel garages and carports for villas in Dubai, Sharjah &amp; Abu Dhabi — transparent pricing, 100% guarantee, 1-to-many-cars.",
       ar: "كراجات ومظلات سيارات من الفولاذ والألمنيوم والألواح الساندويتش للفلل في دبي والشارقة وأبوظبي — تسعير شفاف وضمان 100%، لأي عدد سيارات."
@@ -154,7 +154,7 @@ module.exports = {
 
   "doors-windows": {
     h1: { en: "Custom Doors &amp; Window Installation in Dubai, Sharjah &amp; Abu Dhabi", ar: "تصميم أبواب وتركيب نوافذ مخصص في دبي والشارقة وأبوظبي" },
-    metaTitle: { en: "Custom Doors &amp; Windows Dubai | Procraftx", ar: "أبواب ونوافذ مخصصة دبي | بروكرافتكس" },
+    metaTitle: { en: "Custom Doors &amp; Windows Dubai | CraftX Home", ar: "أبواب ونوافذ مخصصة دبي | CraftX Home" },
     metaDescription: {
       en: "Custom front, interior &amp; sliding doors, plus window installation, replacement &amp; repair — Dubai, Sharjah &amp; Abu Dhabi. 100% guarantee.",
       ar: "أبواب أمامية وداخلية وسحّابة مخصصة، بالإضافة إلى تركيب واستبدال وإصلاح النوافذ — دبي والشارقة وأبوظبي. ضمان 100%."
@@ -202,7 +202,7 @@ module.exports = {
 
   "windows-glass": {
     h1: { en: "Custom Glass Work in Dubai, Sharjah &amp; Abu Dhabi", ar: "أعمال الزجاج المخصصة في دبي والشارقة وأبوظبي" },
-    metaTitle: { en: "Custom Glass Work Dubai | Procraftx", ar: "أعمال زجاج مخصصة دبي | بروكرافتكس" },
+    metaTitle: { en: "Custom Glass Work Dubai | CraftX Home", ar: "أعمال زجاج مخصصة دبي | CraftX Home" },
     metaDescription: {
       en: "Shower glass, mirrors, partitions, balustrades &amp; tabletops — custom glass fabrication in Dubai, Sharjah &amp; Abu Dhabi. 100% guarantee.",
       ar: "زجاج حمام، مرايا، فواصل، حواجز، وطاولات — تصنيع وتركيب زجاج مخصص في دبي والشارقة وأبوظبي. ضمان 100%."
@@ -248,7 +248,7 @@ module.exports = {
 
   "window-tinting": {
     h1: { en: "Residential Window Tinting in Dubai, Sharjah &amp; Abu Dhabi", ar: "تظليل نوافذ المنازل في دبي والشارقة وأبوظبي" },
-    metaTitle: { en: "Window Tinting for Homes Dubai | Procraftx", ar: "تظليل نوافذ المنازل دبي | بروكرافتكس" },
+    metaTitle: { en: "Window Tinting for Homes Dubai | CraftX Home", ar: "تظليل نوافذ المنازل دبي | CraftX Home" },
     metaDescription: {
       en: "Heat-rejection, UV-blocking, privacy &amp; security window film for villas and apartments in Dubai, Sharjah &amp; Abu Dhabi. 100% guarantee.",
       ar: "أفلام عازلة للحرارة، حاجبة للأشعة فوق البنفسجية، وأفلام الخصوصية والأمان للفلل والشقق في دبي والشارقة وأبوظبي. ضمان 100%."
@@ -295,7 +295,7 @@ module.exports = {
   "swimming-pools": {
     guideLink: "poolCostGuide",
     h1: { en: "Swimming Pool Design, Construction &amp; Maintenance in Dubai, Sharjah &amp; Abu Dhabi", ar: "تصميم وإنشاء وصيانة حمامات السباحة في دبي والشارقة وأبوظبي" },
-    metaTitle: { en: "Swimming Pool Construction Dubai | Procraftx", ar: "إنشاء حمامات سباحة دبي | بروكرافتكس" },
+    metaTitle: { en: "Swimming Pool Construction Dubai | CraftX Home", ar: "إنشاء حمامات سباحة دبي | CraftX Home" },
     metaDescription: {
       en: "Custom pool design, construction &amp; renovation for villas in Dubai, Sharjah &amp; Abu Dhabi — infinity-edge &amp; overflow, 100% guarantee.",
       ar: "تصميم وإنشاء وتجديد حمامات سباحة مخصصة للفلل في دبي والشارقة وأبوظبي — حواف لانهائية وفائضة، وضمان 100%."
@@ -341,7 +341,7 @@ module.exports = {
 
   "gardening-irrigation": {
     h1: { en: "Landscaping &amp; Irrigation Services in Dubai, Sharjah &amp; Abu Dhabi", ar: "خدمات تنسيق الحدائق والري في دبي والشارقة وأبوظبي" },
-    metaTitle: { en: "Landscaping &amp; Irrigation Dubai | Procraftx", ar: "تنسيق حدائق وري دبي | بروكرافتكس" },
+    metaTitle: { en: "Landscaping &amp; Irrigation Dubai | CraftX Home", ar: "تنسيق حدائق وري دبي | CraftX Home" },
     metaDescription: {
       en: "Garden design, planting, irrigation installation &amp; repair for villas in Dubai, Sharjah &amp; Abu Dhabi — transparent pricing, 100% guarantee.",
       ar: "تصميم حدائق، زراعة، تركيب وإصلاح أنظمة ري للفلل في دبي والشارقة وأبوظبي — تسعير شفاف وضمان 100%."
@@ -387,7 +387,7 @@ module.exports = {
 
   "furniture-design-build": {
     h1: { en: "Custom Furniture Build in Dubai, Sharjah &amp; Abu Dhabi", ar: "تفصيل الأثاث المخصص في دبي والشارقة وأبوظبي" },
-    metaTitle: { en: "Custom Furniture Build Dubai | Procraftx", ar: "تفصيل أثاث مخصص دبي | بروكرافتكس" },
+    metaTitle: { en: "Custom Furniture Build Dubai | CraftX Home", ar: "تفصيل أثاث مخصص دبي | CraftX Home" },
     metaDescription: {
       en: "Bespoke wardrobes, TV units &amp; kitchen cabinetry designed, built &amp; installed in Dubai, Sharjah &amp; Abu Dhabi. 100% guarantee.",
       ar: "خزائن ملابس ووحدات تلفزيون وخزائن مطبخ مخصصة، تصميم وتصنيع وتركيب في دبي والشارقة وأبوظبي. ضمان 100%."
@@ -429,7 +429,7 @@ module.exports = {
 
   "core-home-maintenance": {
     h1: { en: "Core Home Maintenance — AC, Plumbing, Electrical &amp; Wall Painting in Dubai, Sharjah &amp; Abu Dhabi", ar: "الصيانة المنزلية الأساسية — تكييف، سباكة، كهرباء ودهان في دبي والشارقة وأبوظبي" },
-    metaTitle: { en: "Home Maintenance Services Dubai | Procraftx", ar: "خدمات صيانة منزلية دبي | بروكرافتكس" },
+    metaTitle: { en: "Home Maintenance Services Dubai | CraftX Home", ar: "خدمات صيانة منزلية دبي | CraftX Home" },
     metaDescription: {
       en: "AC servicing, plumbing, electrical &amp; wall painting — one crew for home repairs in Dubai, Sharjah &amp; Abu Dhabi. 100% guarantee.",
       ar: "صيانة تكييف، سباكة، أعمال كهربائية، ودهان جدران — فريق واحد للإصلاحات المنزلية في دبي والشارقة وأبوظبي. ضمان 100%."
@@ -473,7 +473,7 @@ module.exports = {
 
   "furniture-services": {
     h1: { en: "Furniture &amp; Moving Services in Dubai, Sharjah &amp; Abu Dhabi", ar: "خدمات الأثاث والنقل في دبي والشارقة وأبوظبي" },
-    metaTitle: { en: "Furniture Moving, Restoration &amp; Build Dubai | Procraftx", ar: "نقل وترميم وتصنيع أثاث دبي | بروكرافتكس" },
+    metaTitle: { en: "Furniture Moving, Restoration &amp; Build Dubai | CraftX Home", ar: "نقل وترميم وتصنيع أثاث دبي | CraftX Home" },
     metaDescription: {
       en: "Packing &amp; moving, handyman tasks, furniture restoration, and custom furniture build in Dubai, Sharjah &amp; Abu Dhabi. 100% guarantee.",
       ar: "تغليف ونقل، أعمال صيانة عامة، ترميم أثاث، وتصنيع أثاث مخصص في دبي والشارقة وأبوظبي. ضمان 100%."
@@ -519,7 +519,7 @@ module.exports = {
 
   "home-clearing": {
     h1: { en: "Deep Cleaning &amp; Sanitization Services in Dubai, Sharjah &amp; Abu Dhabi", ar: "خدمات التنظيف العميق والتعقيم في دبي والشارقة وأبوظبي" },
-    metaTitle: { en: "Deep Cleaning &amp; Pest Control Dubai | Procraftx", ar: "تنظيف عميق ومكافحة حشرات دبي | بروكرافتكس" },
+    metaTitle: { en: "Deep Cleaning &amp; Pest Control Dubai | CraftX Home", ar: "تنظيف عميق ومكافحة حشرات دبي | CraftX Home" },
     metaDescription: {
       en: "Home cleaning, pest control, furniture cleaning &amp; water tank cleaning in Dubai, Sharjah &amp; Abu Dhabi — transparent pricing, 100% guarantee.",
       ar: "تنظيف منازل، مكافحة حشرات، تنظيف أثاث، وتنظيف خزانات مياه في دبي والشارقة وأبوظبي — تسعير شفاف وضمان 100%."
@@ -565,19 +565,19 @@ module.exports = {
 
   "customize-works": {
     h1: { en: "Custom &amp; Bespoke Home Projects in Dubai, Sharjah &amp; Abu Dhabi", ar: "مشاريع منزلية مخصصة وحسب الطلب في دبي والشارقة وأبوظبي" },
-    metaTitle: { en: "Custom &amp; Bespoke Projects Dubai | Procraftx", ar: "مشاريع مخصصة وحسب الطلب دبي | بروكرافتكس" },
+    metaTitle: { en: "Custom &amp; Bespoke Projects Dubai | CraftX Home", ar: "مشاريع مخصصة وحسب الطلب دبي | CraftX Home" },
     metaDescription: {
       en: "Custom-built storage, bespoke feature walls, and one-off structures in Dubai, Sharjah &amp; Abu Dhabi. Tell us the idea — we design, quote, and build it.",
       ar: "تخزين مصمم خصيصًا، جدران مميزة، وهياكل فريدة في دبي والشارقة وأبوظبي. أخبرنا بفكرتك، ونصممها ونسعّرها وننفّذها."
     },
     overview: {
       en: [
-        "Not every home project fits neatly into a standard category — a wardrobe that needs to fit an odd-shaped alcove, a feature wall combining materials no one else offers as a package, an outdoor structure that's part storage and part seating, or a piece of furniture you already own that just needs the right modification rather than a full replacement. This is what custom work actually means at Procraftx: projects built around your specific idea instead of our fixed service list.",
+        "Not every home project fits neatly into a standard category — a wardrobe that needs to fit an odd-shaped alcove, a feature wall combining materials no one else offers as a package, an outdoor structure that's part storage and part seating, or a piece of furniture you already own that just needs the right modification rather than a full replacement. This is what custom work actually means at CraftX Home: projects built around your specific idea instead of our fixed service list.",
         "The process starts the same way regardless of how unusual the request is — tell us what you have in mind, even if it's just a rough idea or a photo of something similar you've seen. We'll walk through the design with you, confirm materials and scope, and give you a clear quote before any work starts, the same as every other job we do. Because our crews already cover carpentry, metalwork, electrical, glass, and upholstery in-house, a custom project that combines several of these doesn't mean coordinating separate contractors — it's one team, one quote, one timeline.",
         "What's different here compared to our other services: there's no fixed \"what's included\" list, because the scope is defined by your idea, not a template. What stays the same is the guarantee, the licensed and background-checked crew, and the transparent, quote-based pricing — a custom project isn't quoted any less carefully than a standard one."
       ],
       ar: [
-        "ليس كل مشروع منزلي يندرج بدقة ضمن فئة قياسية — خزانة يجب أن تناسب فجوة بشكل غير معتاد، جدار مميز يجمع مواد لا يقدمها أحد كحزمة واحدة، هيكل خارجي جزء منه تخزين وجزء منه جلوس، أو قطعة أثاث تملكها بالفعل وتحتاج فقط للتعديل الصحيح بدل الاستبدال الكامل. هذا هو المقصود فعليًا بالعمل المخصص لدى بروكرافتكس: مشاريع تُبنى حول فكرتك المحددة بدل قائمة خدماتنا الثابتة.",
+        "ليس كل مشروع منزلي يندرج بدقة ضمن فئة قياسية — خزانة يجب أن تناسب فجوة بشكل غير معتاد، جدار مميز يجمع مواد لا يقدمها أحد كحزمة واحدة، هيكل خارجي جزء منه تخزين وجزء منه جلوس، أو قطعة أثاث تملكها بالفعل وتحتاج فقط للتعديل الصحيح بدل الاستبدال الكامل. هذا هو المقصود فعليًا بالعمل المخصص لدى CraftX Home: مشاريع تُبنى حول فكرتك المحددة بدل قائمة خدماتنا الثابتة.",
         "تبدأ العملية بنفس الطريقة بغض النظر عن مدى غرابة الطلب — أخبرنا بما تفكر فيه، حتى لو كانت مجرد فكرة تقريبية أو صورة لشيء مشابه رأيته. سنمر معك على التصميم، ونؤكد المواد والنطاق، ونعطيك عرض سعر واضح قبل بدء أي عمل، تمامًا مثل أي مهمة أخرى ننفذها. وبما أن فرقنا تغطي بالفعل النجارة والأعمال المعدنية والكهرباء والزجاج والتنجيد داخليًا، فمشروع مخصص يجمع عدة حرف لا يعني التنسيق مع مقاولين منفصلين — بل فريق واحد، وعرض سعر واحد، وجدول زمني واحد.",
         "ما يختلف هنا مقارنة بخدماتنا الأخرى: لا توجد قائمة ثابتة لـ«ما يشمله العمل»، لأن النطاق تحدده فكرتك وليس قالبًا جاهزًا. ما يبقى كما هو: الضمان، والفريق المرخّص والمدقّق الخلفية، والتسعير الشفاف — المشروع المخصص لا يُسعَّر بعناية أقل من الخدمة القياسية."
       ]
@@ -609,7 +609,7 @@ module.exports = {
 
   "furniture-design": {
     h1: { en: "Custom Furniture Design in Dubai, Sharjah &amp; Abu Dhabi", ar: "تصميم الأثاث المخصص في دبي والشارقة وأبوظبي" },
-    metaTitle: { en: "Furniture Design Dubai | Procraftx", ar: "تصميم أثاث دبي | بروكرافتكس" },
+    metaTitle: { en: "Furniture Design Dubai | CraftX Home", ar: "تصميم أثاث دبي | CraftX Home" },
     metaDescription: {
       en: "Concept sketches, 3D visuals &amp; material selection for custom furniture in Dubai, Sharjah &amp; Abu Dhabi. Clear price, 100% guarantee.",
       ar: "رسومات مفاهيمية وتصورات ثلاثية الأبعاد واختيار مواد للأثاث المخصص في دبي والشارقة وأبوظبي. سعر واضح وضمان 100%."
@@ -655,7 +655,7 @@ module.exports = {
 
   "plumbing-services": {
     h1: { en: "Plumbing Repair &amp; Installation in Dubai, Sharjah &amp; Abu Dhabi", ar: "إصلاح وتركيب أعمال السباكة في دبي والشارقة وأبوظبي" },
-    metaTitle: { en: "Plumbing Services Dubai | Procraftx", ar: "خدمات سباكة دبي | بروكرافتكس" },
+    metaTitle: { en: "Plumbing Services Dubai | CraftX Home", ar: "خدمات سباكة دبي | CraftX Home" },
     metaDescription: {
       en: "Leak repairs, drain unclogging, and fixture installation for villas and apartments in Dubai, Sharjah &amp; Abu Dhabi. Clear price, 100% guarantee.",
       ar: "إصلاح التسريبات، تسليك المصارف، وتركيب التجهيزات للفلل والشقق في دبي والشارقة وأبوظبي. سعر واضح وضمان 100%."
@@ -701,7 +701,7 @@ module.exports = {
 
   "electrical-services": {
     h1: { en: "Electrical Repairs &amp; Installation in Dubai, Sharjah &amp; Abu Dhabi", ar: "إصلاح وتركيب الأعمال الكهربائية في دبي والشارقة وأبوظبي" },
-    metaTitle: { en: "Electrical Services Dubai | Procraftx", ar: "خدمات كهربائية دبي | بروكرافتكس" },
+    metaTitle: { en: "Electrical Services Dubai | CraftX Home", ar: "خدمات كهربائية دبي | CraftX Home" },
     metaDescription: {
       en: "Wiring repairs, socket installation, and fault-finding for villas and apartments in Dubai, Sharjah &amp; Abu Dhabi. Clear price, 100% guarantee.",
       ar: "إصلاح الأسلاك، تركيب المقابس، وتشخيص الأعطال للفلل والشقق في دبي والشارقة وأبوظبي. سعر واضح وضمان 100%."
@@ -748,7 +748,7 @@ module.exports = {
   "ac-services": {
     guideLink: "acMaintenanceSigns",
     h1: { en: "Air Conditioning (AC) Repair &amp; Servicing in Dubai, Sharjah &amp; Abu Dhabi", ar: "إصلاح وصيانة التكييف في دبي والشارقة وأبوظبي" },
-    metaTitle: { en: "AC Repair &amp; Servicing Dubai | Procraftx", ar: "صيانة وإصلاح تكييف دبي | بروكرافتكس" },
+    metaTitle: { en: "AC Repair &amp; Servicing Dubai | CraftX Home", ar: "صيانة وإصلاح تكييف دبي | CraftX Home" },
     metaDescription: {
       en: "Split, central &amp; window AC servicing, gas refills, leak repair, and AMC plans in Dubai, Sharjah &amp; Abu Dhabi. 24/7 emergency call-outs, 100% guarantee.",
       ar: "صيانة تكييف سبليت ومركزي وشباك، تعبئة غاز، إصلاح تسريبات، وعقود صيانة سنوية (AMC) في دبي والشارقة وأبوظبي. طوارئ على مدار الساعة وضمان 100%."
@@ -796,7 +796,7 @@ module.exports = {
 
   "wall-painting-masonry": {
     h1: { en: "Wall Painting &amp; Masonry Repair in Dubai, Sharjah &amp; Abu Dhabi", ar: "دهان الجدران وإصلاح البناء في دبي والشارقة وأبوظبي" },
-    metaTitle: { en: "Wall Painting &amp; Masonry Dubai | Procraftx", ar: "دهان جدران وبناء دبي | بروكرافتكس" },
+    metaTitle: { en: "Wall Painting &amp; Masonry Dubai | CraftX Home", ar: "دهان جدران وبناء دبي | CraftX Home" },
     metaDescription: {
       en: "Interior &amp; exterior painting, crack repair, and tile or brickwork fixes for villas in Dubai, Sharjah &amp; Abu Dhabi. Clear price, 100% guarantee.",
       ar: "دهان داخلي وخارجي، إصلاح شقوق، وإصلاح بلاط أو طوب للفلل في دبي والشارقة وأبوظبي. سعر واضح وضمان 100%."
@@ -842,7 +842,7 @@ module.exports = {
 
   "home-cleaning": {
     h1: { en: "Recurring Home Cleaning in Dubai, Sharjah &amp; Abu Dhabi", ar: "تنظيف منزلي دوري في دبي والشارقة وأبوظبي" },
-    metaTitle: { en: "Home Cleaning Services Dubai | Procraftx", ar: "خدمات تنظيف منزلي دبي | بروكرافتكس" },
+    metaTitle: { en: "Home Cleaning Services Dubai | CraftX Home", ar: "خدمات تنظيف منزلي دبي | CraftX Home" },
     metaDescription: {
       en: "Weekly or bi-weekly home cleaning — dusting, vacuuming, mopping — for villas and apartments in Dubai, Sharjah &amp; Abu Dhabi. Clear price, 100% guarantee.",
       ar: "تنظيف منزلي أسبوعي أو كل أسبوعين — إزالة غبار، تنظيف بالمكنسة، ومسح — للفلل والشقق في دبي والشارقة وأبوظبي. سعر واضح وضمان 100%."
@@ -888,7 +888,7 @@ module.exports = {
 
   "furniture-cleaning": {
     h1: { en: "Furniture &amp; Upholstery Cleaning in Dubai, Sharjah &amp; Abu Dhabi", ar: "تنظيف الأثاث والمفروشات في دبي والشارقة وأبوظبي" },
-    metaTitle: { en: "Furniture Cleaning Dubai | Procraftx", ar: "تنظيف أثاث دبي | بروكرافتكس" },
+    metaTitle: { en: "Furniture Cleaning Dubai | CraftX Home", ar: "تنظيف أثاث دبي | CraftX Home" },
     metaDescription: {
       en: "Steam cleaning and stain removal for sofas, carpets, and mattresses in Dubai, Sharjah &amp; Abu Dhabi. Clear price, 100% guarantee.",
       ar: "تنظيف بالبخار وإزالة بقع للأرائك والسجاد والمراتب في دبي والشارقة وأبوظبي. سعر واضح وضمان 100%."
@@ -934,7 +934,7 @@ module.exports = {
 
   "water-tank-cleaning": {
     h1: { en: "Water Tank Cleaning in Dubai, Sharjah &amp; Abu Dhabi", ar: "تنظيف خزانات المياه في دبي والشارقة وأبوظبي" },
-    metaTitle: { en: "Water Tank Cleaning Dubai | Procraftx", ar: "تنظيف خزانات مياه دبي | بروكرافتكس" },
+    metaTitle: { en: "Water Tank Cleaning Dubai | CraftX Home", ar: "تنظيف خزانات مياه دبي | CraftX Home" },
     metaDescription: {
       en: "Pressure cleaning for overhead and underground water tanks in Dubai, Sharjah &amp; Abu Dhabi. Clear price, 100% guarantee.",
       ar: "تنظيف بالضغط لخزانات المياه العلوية والأرضية في دبي والشارقة وأبوظبي. سعر واضح وضمان 100%."
@@ -980,7 +980,7 @@ module.exports = {
 
   "disinfection-pest-control": {
     h1: { en: "Pest Control &amp; Disinfection in Dubai, Sharjah &amp; Abu Dhabi", ar: "مكافحة الحشرات والتعقيم في دبي والشارقة وأبوظبي" },
-    metaTitle: { en: "Pest Control &amp; Disinfection Dubai | Procraftx", ar: "مكافحة حشرات وتعقيم دبي | بروكرافتكس" },
+    metaTitle: { en: "Pest Control &amp; Disinfection Dubai | CraftX Home", ar: "مكافحة حشرات وتعقيم دبي | CraftX Home" },
     metaDescription: {
       en: "Pest control for bed bugs, ants &amp; cockroaches, plus surface disinfection, in Dubai, Sharjah &amp; Abu Dhabi. Pet &amp; child-safe products, 100% guarantee.",
       ar: "مكافحة بق الفراش والنمل والصراصير، وتعقيم الأسطح، في دبي والشارقة وأبوظبي. منتجات آمنة للأطفال والحيوانات الأليفة، وضمان 100%."
@@ -1026,7 +1026,7 @@ module.exports = {
 
   "furniture-restoration": {
     h1: { en: "Furniture Restoration &amp; Painting in Dubai, Sharjah &amp; Abu Dhabi", ar: "ترميم ودهان الأثاث في دبي والشارقة وأبوظبي" },
-    metaTitle: { en: "Furniture Restoration Dubai | Procraftx", ar: "ترميم أثاث دبي | بروكرافتكس" },
+    metaTitle: { en: "Furniture Restoration Dubai | CraftX Home", ar: "ترميم أثاث دبي | CraftX Home" },
     metaDescription: {
       en: "Sanding, staining &amp; painting to restore worn wood furniture in Dubai, Sharjah &amp; Abu Dhabi. Color matching, 100% guarantee.",
       ar: "صنفرة وطلاء ودهان لترميم الأثاث الخشبي المتهالك في دبي والشارقة وأبوظبي. مطابقة ألوان وضمان 100%."
@@ -1072,7 +1072,7 @@ module.exports = {
 
   "handyman-services": {
     h1: { en: "Handyman Services in Dubai, Sharjah &amp; Abu Dhabi", ar: "خدمات الصيانة العامة في دبي والشارقة وأبوظبي" },
-    metaTitle: { en: "Handyman Services Dubai | Procraftx", ar: "خدمات صيانة عامة دبي | بروكرافتكس" },
+    metaTitle: { en: "Handyman Services Dubai | CraftX Home", ar: "خدمات صيانة عامة دبي | CraftX Home" },
     metaDescription: {
       en: "Shelving, TV mounting, and small everyday fixes in Dubai, Sharjah &amp; Abu Dhabi — same-visit jobs, no dedicated trade booking needed. 100% guarantee.",
       ar: "تعليق أرفف، تركيب شاشات، وإصلاحات منزلية بسيطة في دبي والشارقة وأبوظبي — مهام بنفس الزيارة دون حجز حرفة مستقلة. ضمان 100%."
@@ -1118,7 +1118,7 @@ module.exports = {
 
   "packers-movers": {
     h1: { en: "Packing &amp; Moving Services in Dubai, Sharjah &amp; Abu Dhabi", ar: "خدمات التغليف والنقل في دبي والشارقة وأبوظبي" },
-    metaTitle: { en: "Packers &amp; Movers Dubai | Procraftx", ar: "تغليف ونقل دبي | بروكرافتكس" },
+    metaTitle: { en: "Packers &amp; Movers Dubai | CraftX Home", ar: "تغليف ونقل دبي | CraftX Home" },
     metaDescription: {
       en: "Safe local packing, loading &amp; moving between villas and apartments in Dubai, Sharjah &amp; Abu Dhabi. Clear price, 100% guarantee.",
       ar: "تغليف ونقل آمن محلي بين الفلل والشقق في دبي والشارقة وأبوظبي. سعر واضح وضمان 100%."

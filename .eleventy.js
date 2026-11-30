@@ -52,13 +52,13 @@ function deEnt(s) {
 // still merging with the full node where that is present.
 const BUSINESS_REF = {
   "@type": "HomeAndConstructionBusiness",
-  "@id": "https://www.procraftx.ae/#business",
-  name: "Procraftx",
-  url: "https://www.procraftx.ae/"
+  "@id": "https://www.craftxhome.com/#business",
+  name: "CraftX Home",
+  url: "https://www.craftxhome.com/"
 };
 
 function buildOfferCatalog(lang) {
-  const prefix = `https://www.procraftx.ae/${lang === "ar" ? "ar/" : ""}`;
+  const prefix = `https://www.craftxhome.com/${lang === "ar" ? "ar/" : ""}`;
   const items = [];
   servicesData.categories.forEach((cat) => {
     // Each individual service now has its own detail page, so its Offer
@@ -113,13 +113,13 @@ module.exports = function (eleventyConfig) {
     const obj = {
       "@context": "https://schema.org",
       "@type": "HomeAndConstructionBusiness",
-      "@id": "https://www.procraftx.ae/#business",
-      name: "Procraftx",
-      alternateName: "بروكرافتكس",
+      "@id": "https://www.craftxhome.com/#business",
+      name: "CraftX Home",
+      alternateName: ["Procraftx", "بروكرافتكس"],
       description: deEnt(p.jsonLdDescription[lang]),
-      url: lang === "ar" ? "https://www.procraftx.ae/ar/" : "https://www.procraftx.ae/",
-      image: "https://www.procraftx.ae/assets/images/service-promo-poster.jpg",
-      logo: "https://www.procraftx.ae/assets/images/logo.png",
+      url: lang === "ar" ? "https://www.craftxhome.com/ar/" : "https://www.craftxhome.com/",
+      image: "https://www.craftxhome.com/assets/images/service-promo-poster.jpg",
+      logo: "https://www.craftxhome.com/assets/images/logo.png",
       telephone: siteData.business.phone,
       email: siteData.business.email,
       address: { "@type": "PostalAddress", addressLocality: "Dubai", addressCountry: "AE" },
@@ -149,17 +149,17 @@ module.exports = function (eleventyConfig) {
 
   eleventyConfig.addFilter("articleJsonLd", function (pageKey, lang) {
     const p = pagesData[pageKey];
-    const url = `https://www.procraftx.ae/${lang === "ar" ? "ar/" : ""}${p.slug}.html`;
+    const url = `https://www.craftxhome.com/${lang === "ar" ? "ar/" : ""}${p.slug}.html`;
     const obj = {
       "@context": "https://schema.org",
       "@type": "Article",
       headline: deEnt(p.heroH1[lang]),
       description: deEnt(p.description[lang]),
-      image: "https://www.procraftx.ae/assets/images/service-promo-poster.jpg",
+      image: "https://www.craftxhome.com/assets/images/service-promo-poster.jpg",
       inLanguage: lang,
       datePublished: p.datePublished,
       dateModified: p.datePublished,
-      author: { "@type": "Organization", name: "Procraftx" },
+      author: { "@type": "Organization", name: "CraftX Home" },
       publisher: BUSINESS_REF,
       mainEntityOfPage: url,
       url
@@ -169,7 +169,7 @@ module.exports = function (eleventyConfig) {
 
   eleventyConfig.addFilter("guideBreadcrumbJsonLd", function (pageKey, lang) {
     const p = pagesData[pageKey];
-    const prefix = `https://www.procraftx.ae/${lang === "ar" ? "ar/" : ""}`;
+    const prefix = `https://www.craftxhome.com/${lang === "ar" ? "ar/" : ""}`;
     const itemListElement = [
       { "@type": "ListItem", position: 1, name: siteData.detailPage.breadcrumbHome[lang], item: prefix },
       { "@type": "ListItem", position: 2, name: lang === "ar" ? p.heroH1.ar : deEnt(p.heroH1.en), item: `${prefix}${p.slug}.html` }
@@ -213,7 +213,7 @@ module.exports = function (eleventyConfig) {
       provider: BUSINESS_REF,
       areaServed: siteData.business.areaServed.map((c) => ({ "@type": "City", name: c[lang] })),
       inLanguage: lang,
-      url: `https://www.procraftx.ae/${lang === "ar" ? "ar/" : ""}${topic.id}.html`
+      url: `https://www.craftxhome.com/${lang === "ar" ? "ar/" : ""}${topic.id}.html`
     };
     return JSON.stringify(obj, null, 2);
   });
@@ -221,7 +221,7 @@ module.exports = function (eleventyConfig) {
   // Matches the visible breadcrumb ("Home / Topic") on each detail page.
   eleventyConfig.addFilter("detailBreadcrumbJsonLd", function (topicId, lang) {
     const topic = detailTopicsData.find((t) => t.id === topicId);
-    const prefix = `https://www.procraftx.ae/${lang === "ar" ? "ar/" : ""}`;
+    const prefix = `https://www.craftxhome.com/${lang === "ar" ? "ar/" : ""}`;
     const itemListElement = [
       { "@type": "ListItem", position: 1, name: siteData.detailPage.breadcrumbHome[lang], item: prefix }
     ];

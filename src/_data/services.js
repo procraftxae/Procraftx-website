@@ -108,7 +108,7 @@ module.exports = {
         {
           id: "packers-movers",
           img: "assets/images/packers-movers-service.jpg",
-          alt: { en: "Procraftx crew wrapping furniture and loading a moving truck", ar: "طاقم بروكرافتكس يغلّف الأثاث ويحمّل شاحنة نقل" },
+          alt: { en: "CraftX Home crew wrapping furniture and loading a moving truck", ar: "طاقم CraftX Home يغلّف الأثاث ويحمّل شاحنة نقل" },
           name: { en: "Packers &amp; Movers", ar: "التغليف والنقل" },
           desc: { en: "Safe packing, loading, and moving to your new home.", ar: "تغليف وتحميل ونقل آمن إلى منزلك الجديد." }
         }

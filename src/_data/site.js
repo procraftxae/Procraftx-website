@@ -2,7 +2,7 @@ module.exports = {
   gtmContainerId: "GTM-5VSBLKVZ",
 
   business: {
-    name: "Procraftx",
+    name: "CraftX Home",
     tradeLicenseNumber: "1532639",
     phone: "+971507917075",
     phoneDisplay: "050 791 7075",
@@ -37,7 +37,7 @@ module.exports = {
     },
     ctaBook: { en: "Book a Free Visit", ar: "احجز زيارة مجانية" },
     ctaSee: { en: "See Specialties &amp; Services", ar: "استعرض التخصصات والخدمات" },
-    videoAriaLabel: { en: "Procraftx crew at work", ar: "طاقم بروكرافتكس أثناء العمل" },
+    videoAriaLabel: { en: "CraftX Home crew at work", ar: "طاقم CraftX Home أثناء العمل" },
     mobileLinkAriaLabel: { en: "See all specialties and services", ar: "عرض كل التخصصات والخدمات" },
     pauseVideo: { en: "Pause background video", ar: "إيقاف الفيديو مؤقتًا" },
     playVideo: { en: "Play background video", ar: "تشغيل الفيديو" }
@@ -75,18 +75,18 @@ module.exports = {
 
   about: {
     eyebrow: { en: "About Us", ar: "من نحن" },
-    photoAlt: { en: "Procraftx crew standing in front of a villa with their service van", ar: "طاقم بروكرافتكس أمام فيلا مع سيارة الخدمة" },
+    photoAlt: { en: "CraftX Home crew standing in front of a villa with their service van", ar: "طاقم CraftX Home أمام فيلا مع سيارة الخدمة" },
     h2: { en: "One trusted crew for everything your home needs.", ar: "فريق موثوق واحد لكل ما يحتاجه منزلك." },
     body: {
-      en: "Welcome to Procraftx! Our mission is to give every home in Dubai, Sharjah and Abu Dhabi one trusted crew for everything it needs, instead of a different contractor for every job. We believe your home deserves the same care and attention to detail as any showroom — so our licensed, background-checked technicians handle it that way, backed by a 100% guarantee on every visit. Whether it's a leaking tap, a full furniture restoration, or a custom-built majlis, we quote fairly, show up on time, and get it right the first time.",
-      ar: "مرحبًا بك في بروكرافتكس! مهمتنا هي أن نمنح كل منزل في دبي والشارقة وأبوظبي فريقًا موثوقًا واحدًا لكل ما يحتاجه، بدلاً من مقاول مختلف لكل مهمة. نؤمن أن منزلك يستحق نفس العناية والاهتمام بالتفاصيل التي يحظى بها أي صالة عرض — لذا يتعامل فنيونا المرخّصون والمدقّق في خلفياتهم بهذه الروح، مدعومين بضمان 100% على كل زيارة. سواء كانت حنفية تسرّب، أو ترميم أثاث كامل، أو مجلس مبني حسب الطلب، نقدّم عرض سعر عادل، ونصل في الوقت المحدد، وننجز العمل بشكل صحيح من أول مرة."
+      en: "Welcome to CraftX Home! Our mission is to give every home in Dubai, Sharjah and Abu Dhabi one trusted crew for everything it needs, instead of a different contractor for every job. We believe your home deserves the same care and attention to detail as any showroom — so our licensed, background-checked technicians handle it that way, backed by a 100% guarantee on every visit. Whether it's a leaking tap, a full furniture restoration, or a custom-built majlis, we quote fairly, show up on time, and get it right the first time.",
+      ar: "مرحبًا بك في CraftX Home! مهمتنا هي أن نمنح كل منزل في دبي والشارقة وأبوظبي فريقًا موثوقًا واحدًا لكل ما يحتاجه، بدلاً من مقاول مختلف لكل مهمة. نؤمن أن منزلك يستحق نفس العناية والاهتمام بالتفاصيل التي يحظى بها أي صالة عرض — لذا يتعامل فنيونا المرخّصون والمدقّق في خلفياتهم بهذه الروح، مدعومين بضمان 100% على كل زيارة. سواء كانت حنفية تسرّب، أو ترميم أثاث كامل، أو مجلس مبني حسب الطلب، نقدّم عرض سعر عادل، ونصل في الوقت المحدد، وننجز العمل بشكل صحيح من أول مرة."
     },
     cta: { en: "Chat on WhatsApp", ar: "تواصل عبر واتساب" }
   },
 
   faqPreviewHead: {
     eyebrow: { en: "FAQs", ar: "الأسئلة الشائعة" },
-    h2: { en: "Answers to Common Questions About Procraftx Home Maintenance Services", ar: "إجابات على الأسئلة الشائعة حول خدمات الصيانة المنزلية لدى بروكرافتكس" },
+    h2: { en: "Answers to Common Questions About CraftX Home Maintenance Services", ar: "إجابات على الأسئلة الشائعة حول خدمات الصيانة المنزلية لدى CraftX Home" },
     more: { en: "Learn More", ar: "اعرف المزيد" }
   },
 

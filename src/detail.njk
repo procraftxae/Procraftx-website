@@ -11,7 +11,7 @@ permalink: "{% if page.lang == 'ar' %}ar/{{ page.topic.id }}.html{% else %}{{ pa
 {%- from "contact-section.njk" import section as contactSection -%}
 {%- from "service-card.njk" import card as serviceCard -%}
 {%- set isAr = lang == "ar" -%}
-{%- set ogImage = "https://www.procraftx.ae/" + topic.images[0].src if topic.images.length else "https://www.procraftx.ae/assets/images/logos/procraftx-google-ads-1200.png" -%}
+{%- set ogImage = "https://www.craftxhome.com/" + topic.images[0].src if topic.images.length else "https://www.craftxhome.com/assets/images/logos/procraftx-google-ads-1200.png" -%}
 <!DOCTYPE html>
 <html lang="{{ lang }}"{{ ' dir="rtl"' | safe if isAr }}>
 <head>
@@ -25,15 +25,15 @@ permalink: "{% if page.lang == 'ar' %}ar/{{ page.topic.id }}.html{% else %}{{ pa
 <meta name="theme-color" content="#000000">
 <title>{{ content.metaTitle[lang] | safe }}</title>
 <meta name="description" content="{{ content.metaDescription[lang] | safe }}">
-<link rel="canonical" href="https://www.procraftx.ae/{{ 'ar/' if isAr }}{{ topic.id }}.html">
-<link rel="alternate" hreflang="en" href="https://www.procraftx.ae/{{ topic.id }}.html">
-<link rel="alternate" hreflang="ar" href="https://www.procraftx.ae/ar/{{ topic.id }}.html">
-<link rel="alternate" hreflang="x-default" href="https://www.procraftx.ae/{{ topic.id }}.html">
+<link rel="canonical" href="https://www.craftxhome.com/{{ 'ar/' if isAr }}{{ topic.id }}.html">
+<link rel="alternate" hreflang="en" href="https://www.craftxhome.com/{{ topic.id }}.html">
+<link rel="alternate" hreflang="ar" href="https://www.craftxhome.com/ar/{{ topic.id }}.html">
+<link rel="alternate" hreflang="x-default" href="https://www.craftxhome.com/{{ topic.id }}.html">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Procraftx">
+<meta property="og:site_name" content="CraftX Home">
 <meta property="og:title" content="{{ content.metaTitle[lang] | safe }}">
 <meta property="og:description" content="{{ content.metaDescription[lang] | safe }}">
-<meta property="og:url" content="https://www.procraftx.ae/{{ 'ar/' if isAr }}{{ topic.id }}.html">
+<meta property="og:url" content="https://www.craftxhome.com/{{ 'ar/' if isAr }}{{ topic.id }}.html">
 <meta property="og:image" content="{{ ogImage }}">
 <meta property="og:locale" content="{{ 'ar_AE' if isAr else 'en_AE' }}">
 <meta property="og:locale:alternate" content="{{ 'en_AE' if isAr else 'ar_AE' }}">
