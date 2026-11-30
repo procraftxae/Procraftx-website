@@ -60,8 +60,8 @@ module.exports = [
       { src: "assets/images/majlis-1.jpg", alt: { en: "Modern glass majlis with sheer curtains and lounge seating", ar: "مجلس زجاجي حديث بستائر شفافة ومقاعد استرخاء" } },
       { src: "assets/images/majlis-2.jpg", alt: { en: "Outdoor pergola majlis with modern lounge furniture", ar: "مجلس برجولا خارجي بأثاث استرخاء حديث" } },
       { src: "assets/images/majlis-3.jpg", alt: { en: "Traditional majlis annex with tiled roof and glass doors", ar: "ملحق مجلس تقليدي بسقف مبلط وأبواب زجاجية" } },
-      { src: "assets/images/majlis-4.jpg", alt: { en: "Ornate traditional Arabic majlis tent with gold detailing", ar: "خيمة مجلس عربي تقليدي مزخرفة بتفاصيل ذهبية" } },
-      { src: "assets/images/majlis-5.jpg", alt: { en: "Modern sandwich panel guest annex with garden lighting", ar: "ملحق ضيافة حديث بألواح ساندويتش وإضاءة حدائق" } }
+      { src: "assets/images/majlis-4.jpg", alt: { en: "Modern glass-walled majlis annex with wood-slat screens, lit at dusk", ar: "ملحق مجلس حديث بجدران زجاجية وألواح خشبية مُشرّحة، مُضاء وقت الغسق" } },
+      { src: "assets/images/majlis-5.jpg", alt: { en: "Glass-walled majlis annex attached to a villa, lit at dusk", ar: "ملحق مجلس بجدران زجاجية ملحق بفيلا، مُضاء وقت الغسق" } }
     ],
     h3: { en: "Custom Outdoor Majlis &amp; Pergolas", ar: "المجالس الخارجية المخصصة والبرجولات" },
     shortDesc: { en: "Glass, traditional, and sandwich panel majlis, pergolas, and guest annexes — built from the ground up with a 100% guarantee.", ar: "مجالس زجاجية وتقليدية وبألواح ساندويتش وبرجولات وملحقات ضيافة — تُبنى من الألف إلى الياء بضمان 100%." },
