@@ -57,6 +57,15 @@ const BUSINESS_REF = {
   url: "https://www.craftxhome.com/"
 };
 
+// Cities + named Dubai districts together, typed correctly per schema.org
+// (City for the emirates, Place for neighborhoods within Dubai).
+function buildAreaServed(lang) {
+  return [
+    ...siteData.business.areaServed.map((c) => ({ "@type": "City", name: c[lang] })),
+    ...siteData.business.areaServedDistricts.map((d) => ({ "@type": "Place", name: d[lang] }))
+  ];
+}
+
 function buildOfferCatalog(lang) {
   const prefix = `https://www.craftxhome.com/${lang === "ar" ? "ar/" : ""}`;
   const items = [];
@@ -79,7 +88,7 @@ function buildOfferCatalog(lang) {
   specialtiesData.forEach((sp) => {
     items.push({
       "@type": "Offer",
-      itemOffered: { "@type": "Service", name: deEnt(sp.h4[lang]), description: deEnt(sp.longDesc[lang]), url: `${prefix}${sp.id}.html` }
+      itemOffered: { "@type": "Service", name: deEnt(sp.h3[lang]), description: deEnt(sp.longDesc[lang]), url: `${prefix}${sp.id}.html` }
     });
   });
   const cc = siteData.customizeCard;
@@ -131,7 +140,7 @@ module.exports = function (eleventyConfig) {
       priceRange: "$$",
       inLanguage: lang,
       openingHours: "Mo-Su 00:00-23:59",
-      areaServed: siteData.business.areaServed.map((c) => ({ "@type": "City", name: c[lang] })),
+      areaServed: buildAreaServed(lang),
       hasOfferCatalog: {
         "@type": "OfferCatalog",
         name: deEnt(p.jsonLdCatalogName[lang]),
@@ -208,10 +217,10 @@ module.exports = function (eleventyConfig) {
     const obj = {
       "@context": "https://schema.org",
       "@type": "Service",
-      name: lang === "ar" ? content.h1.ar : deEnt(content.h1.en),
+      name: lang === "ar" ? topic.h3.ar : deEnt(topic.h3.en),
       description: lang === "ar" ? content.metaDescription.ar : deEnt(content.metaDescription.en),
       provider: BUSINESS_REF,
-      areaServed: siteData.business.areaServed.map((c) => ({ "@type": "City", name: c[lang] })),
+      areaServed: buildAreaServed(lang),
       inLanguage: lang,
       url: `https://www.craftxhome.com/${lang === "ar" ? "ar/" : ""}${topic.id}.html`
     };

@@ -18,6 +18,19 @@ module.exports = {
       { en: "Dubai", ar: "دبي" },
       { en: "Sharjah", ar: "الشارقة" },
       { en: "Abu Dhabi", ar: "أبوظبي" }
+    ],
+    // Named Dubai districts for local-SEO areaServed depth — schema'd as
+    // Place (not City) since these are neighborhoods, not cities in their
+    // own right. Kept separate from areaServed above for correct typing.
+    areaServedDistricts: [
+      { en: "Dubai Marina", ar: "دبي مارينا" },
+      { en: "Palm Jumeirah", ar: "نخلة جميرا" },
+      { en: "Downtown Dubai", ar: "داون تاون دبي" },
+      { en: "Jumeirah", ar: "جميرا" },
+      { en: "Emirates Hills", ar: "تلال الإمارات" },
+      { en: "Al Khawaneej", ar: "الخوانيج" },
+      { en: "Nad Al Sheba", ar: "ند الشبا" },
+      { en: "Mirdif", ar: "مردف" }
     ]
   },
 
