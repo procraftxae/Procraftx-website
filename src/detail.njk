@@ -128,15 +128,15 @@ permalink: "{% if page.lang == 'ar' %}ar/{{ page.topic.id }}.html{% else %}{{ pa
 
     <div class="detail-process reveal">
       <h2>{{ site.detailPage.processTitle[lang] | safe }}</h2>
-      <div class="process-grid">
+      <ol class="process-grid">
         {% for step in site.detailPage.processSteps %}
-        <div class="process-step">
+        <li class="process-step">
           <span class="process-num">{{ loop.index }}</span>
           <h3>{{ step.title[lang] | safe }}</h3>
           <p>{{ step.desc[lang] | safe }}</p>
-        </div>
+        </li>
         {% endfor %}
-      </div>
+      </ol>
       <a href="#contact" class="btn btn-red" data-service="{{ topic.dataService[lang] | safe }}">{{ "Request quote" if lang == "en" else "اطلب عرض سعر" }} <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
     </div>
 
