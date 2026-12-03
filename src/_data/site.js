@@ -139,7 +139,11 @@ module.exports = {
     areaServedLabel: { en: "Proudly serving", ar: "نخدم بفخر" },
     rights: { en: "All rights reserved.", ar: "جميع الحقوق محفوظة." },
     privacyLink: { en: "Privacy Policy", ar: "سياسة الخصوصية" },
-    licenseLabel: { en: "Trade License No.", ar: "رقم الرخصة التجارية" }
+    licenseLabel: { en: "Trade License No.", ar: "رقم الرخصة التجارية" },
+    crossPromoPrefix: {
+      en: "Looking for premium car wash & detailing? Discover our sister brand:",
+      ar: "هل تبحث عن غسيل وعناية فائقة لسيارتك؟ اكتشف علامتنا الشقيقة:"
+    }
   },
 
   // Shared across all 10 detail pages (src/detail.njk) — same 4-step

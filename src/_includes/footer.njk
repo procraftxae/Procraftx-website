@@ -3,6 +3,7 @@
 {% set specialtiesHref = "index.html#specialties" if offHome else "#specialties" %}
 {% set aboutHref = "index.html#about" if offHome else "#about" %}
 {% set contactHref = "index.html#contact" if offHome else "#contact" %}
+{% set shinexAutosHref = "https://www.shinexautos.com/ar/" if isAr else "https://www.shinexautos.com/" %}
 <footer class="site-footer">
   <div class="wrap footer-grid">
     <div class="footer-brand">
@@ -63,6 +64,15 @@
     <div class="wrap">
       <p>&copy; {{ currentYear }} {{ site.business.name }}. {{ site.footer.rights[lang] | safe }}</p>
       <a href="privacy-policy.html" class="footer-privacy-link">{{ site.footer.privacyLink[lang] | safe }}</a>
+    </div>
+    <!-- Soft cross-promotion to the owner's other business (sister brand),
+         a muted footnote line rather than a nav item, so it doesn't compete
+         with this page's own calls to action. target=_blank so a visitor
+         mid-enquiry never loses this page. -->
+    <div class="wrap footer-crosspromo-wrap">
+      <a href="{{ shinexAutosHref }}?utm_source=craftxhome&utm_medium=cross_promo&utm_campaign=sister_brand" target="_blank" rel="noopener noreferrer" class="footer-crosspromo">
+        {{ site.footer.crossPromoPrefix[lang] | safe }} <span class="footer-crosspromo-brand">Shinex Autos {{ "←" if isAr else "→" }}</span>
+      </a>
     </div>
   </div>
 </footer>

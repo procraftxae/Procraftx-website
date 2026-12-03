@@ -629,6 +629,10 @@
   .footer-bottom p{font-size:13px;color:rgba(255,255,255,0.55);}
   .footer-privacy-link{font-size:13px;color:rgba(255,255,255,0.55);transition:color .2s ease;}
   .footer-privacy-link:hover{color:#fff;}
+  .footer-bottom .wrap.footer-crosspromo-wrap{justify-content:center;padding-top:0;}
+  .footer-crosspromo{font-size:13px;color:rgba(255,255,255,0.55);transition:color .2s ease;}
+  .footer-crosspromo:hover{color:rgba(255,255,255,0.85);}
+  .footer-crosspromo-brand{color:var(--red);font-weight:600;}
   html[dir="rtl"] .footer-social{direction:ltr;}
 
   /* ============================================================
