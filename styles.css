@@ -749,4 +749,8 @@
     .footer-brand{grid-column:1 / -1;}
     .footer-brand p{max-width:none;}
     .footer-bottom .wrap{padding:16px 20px;text-align:center;}
+    /* clears the fixed call/WhatsApp buttons (58px circles, 24px from the
+       bottom edge) so they don't sit on top of this row when scrolled all
+       the way down on mobile. */
+    .footer-bottom .wrap.footer-crosspromo-wrap{padding-bottom:100px;}
   }
