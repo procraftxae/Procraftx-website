@@ -141,8 +141,8 @@ module.exports = {
     privacyLink: { en: "Privacy Policy", ar: "سياسة الخصوصية" },
     licenseLabel: { en: "Trade License No.", ar: "رقم الرخصة التجارية" },
     crossPromoPrefix: {
-      en: "Looking for premium car wash & detailing? Discover our sister brand:",
-      ar: "هل تبحث عن غسيل وعناية فائقة لسيارتك؟ اكتشف علامتنا الشقيقة:"
+      en: "Looking for car wash, tinting, polishing, or premium detailing? Discover our sister brand with one click:",
+      ar: "هل تبحث عن غسيل أو تظليل أو تلميع أو عناية فائقة لسيارتك؟ اكتشف علامتنا الشقيقة بضغطة زر:"
     }
   },
 

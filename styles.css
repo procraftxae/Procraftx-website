@@ -630,9 +630,15 @@
   .footer-privacy-link{font-size:13px;color:rgba(255,255,255,0.55);transition:color .2s ease;}
   .footer-privacy-link:hover{color:#fff;}
   .footer-bottom .wrap.footer-crosspromo-wrap{justify-content:center;padding-top:0;}
-  .footer-crosspromo{font-size:13px;color:rgba(255,255,255,0.55);transition:color .2s ease;}
-  .footer-crosspromo:hover{color:rgba(255,255,255,0.85);}
-  .footer-crosspromo-brand{color:var(--red);font-weight:600;}
+  .footer-crosspromo{
+    display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap;justify-content:center;
+    background:#fff;color:var(--ink);
+    font-size:13px;font-weight:500;
+    padding:10px 22px;border-radius:100px;
+    transition:transform .2s ease, box-shadow .2s ease;
+  }
+  .footer-crosspromo:hover{transform:translateY(-2px);box-shadow:0 10px 22px -10px rgba(0,0,0,0.5);color:var(--ink);}
+  .footer-crosspromo-brand{color:var(--red);font-weight:700;}
   html[dir="rtl"] .footer-social{direction:ltr;}
 
   /* ============================================================
