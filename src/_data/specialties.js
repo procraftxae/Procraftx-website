@@ -20,7 +20,7 @@ module.exports = [
       { src: "assets/images/interior-5.jpg", alt: { en: "Majlis seating area styled with décor and lighting", ar: "منطقة جلوس مجلس منسقة بديكور وإضاءة" } }
     ],
     h3: { en: "Interior Design", ar: "التصميم الداخلي" },
-    shortDesc: { en: "Concept design, space planning, and full styling for any room or full home renovation — transparent pricing, 100% guarantee.", ar: "تصميم وتخطيط مساحات وتنسيق كامل لأي غرفة أو تجديد منزل كامل — تسعير شفاف وضمان 100%." },
+    shortDesc: { en: "Concept design, space planning, and full styling for any room or full home renovation, with transparent pricing and a 100% guarantee.", ar: "تصميم وتخطيط مساحات وتنسيق كامل لأي غرفة أو تجديد منزل كامل، بتسعير شفاف وضمان 100%." },
     h4: { en: "Interior Design, Renovation &amp; Fit-Out", ar: "التصميم الداخلي والتجديد والتجهيز" },
     longDesc: {
       en: "Full interior design service covering concept development, space planning, and layout optimisation, with mood boards and 3D visuals so you can see the result before work begins. We handle material, finish and colour selection, flooring and wall treatments, wood/PVC/3D wall panel installation, decorative floor and wall finishes, wood-alternative (WPC), stone-alternative, and marble-alternative surfaces, moisture-resistant board alternatives to chipboard for joinery, false ceilings and gypsum work, lighting design, curtains and blinds, and custom joinery including wardrobes, TV units, and kitchen cabinetry. Delivery covers furniture sourcing and placement, décor and accessory styling, and complete supervised fit-out — covering everything from a studio renovation or bedroom renovation to a full apartment renovation or full home renovation. Every project is handled by our own licensed, background-checked design and joinery team — one point of contact from first sketch to final walkthrough.",
@@ -42,7 +42,7 @@ module.exports = [
       { src: "assets/images/furniture-design-build-5.jpg", alt: { en: "Carpenter measuring a custom-built wooden bedside table", ar: "نجار يقيس طاولة جانبية خشبية مصنوعة حسب الطلب" } }
     ],
     h3: { en: "Custom Furniture Build", ar: "تفصيل الأثاث المخصص" },
-    shortDesc: { en: "Bespoke wardrobes, TV units, and cabinetry designed, built, and installed to fit your space — transparent pricing, 100% guarantee.", ar: "خزائن ووحدات تلفزيون وخزائن مطبخ تُصمَّم وتُصنَّع وتُركَّب لتناسب مساحتك — تسعير شفاف وضمان 100%." },
+    shortDesc: { en: "Custom wardrobes, TV units, and cabinetry designed, built, and installed to fit your space, with transparent pricing and a 100% guarantee.", ar: "خزائن ووحدات تلفزيون وخزائن مطبخ تُصمَّم وتُصنَّع وتُركَّب لتناسب مساحتك، بتسعير شفاف وضمان 100%." },
     h4: { en: "Bespoke Furniture Design, Build &amp; Installation", ar: "تصميم وتصنيع وتركيب أثاث حسب الطلب" },
     longDesc: {
       en: "Design, fabrication, and installation of bespoke furniture built to the exact dimensions of your space — wardrobes, TV units, kitchen and bathroom cabinetry, shelving, and one-off statement pieces, in your choice of wood, laminate, veneer, or painted finish. We handle material selection, 3D visuals before fabrication, and final fitting, so every piece fits perfectly and matches the rest of your interior. Every project is built and installed by our own licensed, background-checked joinery team — one point of contact from first sketch to final placement, with a clear price agreed before work starts and a 100% guarantee on materials and workmanship.",
@@ -64,7 +64,7 @@ module.exports = [
       { src: "assets/images/majlis-5.jpg", alt: { en: "Glass-walled majlis annex attached to a villa, lit at dusk", ar: "ملحق مجلس بجدران زجاجية ملحق بفيلا، مُضاء وقت الغسق" } }
     ],
     h3: { en: "Custom Outdoor Majlis &amp; Pergolas", ar: "المجالس الخارجية المخصصة والبرجولات" },
-    shortDesc: { en: "Glass, traditional, and sandwich panel majlis, pergolas, and guest annexes — built from the ground up with a 100% guarantee.", ar: "مجالس زجاجية وتقليدية وبألواح ساندويتش وبرجولات وملحقات ضيافة — تُبنى من الألف إلى الياء بضمان 100%." },
+    shortDesc: { en: "Glass, traditional, and sandwich panel majlis, pergolas, and guest annexes, built from the ground up with a 100% guarantee.", ar: "مجالس زجاجية وتقليدية وبألواح ساندويتش وبرجولات وملحقات ضيافة، تُبنى من الألف إلى الياء بضمان 100%." },
     h4: { en: "Majlis Design, Construction &amp; Renovation", ar: "تصميم وبناء وتجديد المجالس" },
     longDesc: {
       en: "Design, construction, renovation, and expansion of glass majlis, traditional Arabic majlis, sandwich panel majlis, pergolas, and guest annexes, including complete interior fit-out — custom seating, flooring, wall cladding, ceilings, lighting, curtains, insulation, and décor. Ongoing maintenance covers roof repairs, waterproofing, repainting, AC servicing, electrical and plumbing work, glass replacement, structural repairs, aluminium doors and windows, sliding glass systems, weatherproof enclosures, stone cladding, decorative façades, paving, boundary walls, and outdoor lighting — plus bespoke features like smart lighting, sound systems, fireplaces, coffee stations, TV units, and custom storage. One licensed crew handles the whole project, from foundation to final styling, so nothing gets lost between subcontractors.",
@@ -86,7 +86,7 @@ module.exports = [
       { src: "assets/images/garage-5.jpg", alt: { en: "Wooden pergola-style carport shading two vehicles", ar: "مظلة خشبية على طراز البرجولا تظلل سيارتين" } }
     ],
     h3: { en: "Custom Car Garages &amp; Outdoor Carports", ar: "كراجات السيارات والمظلات الخارجية المخصصة" },
-    shortDesc: { en: "Custom garages, carports, and parking shades in steel, aluminum, or sandwich panel — transparent pricing, 100% guarantee.", ar: "كراجات ومظلات سيارات مخصصة بالفولاذ أو الألمنيوم أو الألواح الساندويتش — تسعير شفاف وضمان 100%." },
+    shortDesc: { en: "Custom garages, carports, and parking shades in steel, aluminum, or sandwich panel, with transparent pricing and a 100% guarantee.", ar: "كراجات ومظلات سيارات مخصصة بالفولاذ أو الألمنيوم أو الألواح الساندويتش، بتسعير شفاف وضمان 100%." },
     h4: { en: "Custom Car Garage &amp; Carport Construction", ar: "إنشاء كراجات ومظلات سيارات مخصصة" },
     longDesc: {
       en: "Design and build of custom car garages, carports, and parking shades — steel structures, aluminum garages, and sandwich panel garages built to protect vehicles and suit residential properties. Every structure is built by our own licensed, background-checked crew and comes with a guarantee on materials and workmanship.",
@@ -108,7 +108,7 @@ module.exports = [
       { src: "assets/images/pool-5.jpg", alt: { en: "Illuminated pool with underwater lighting at dusk", ar: "مسبح مضاء بإضاءة تحت الماء عند الغروب" } }
     ],
     h3: { en: "Swimming Pool Construction &amp; Design", ar: "إنشاء وتصميم حمامات السباحة" },
-    shortDesc: { en: "Custom pool design, construction, renovation, and ongoing maintenance — quoted up front, 100% guarantee.", ar: "تصميم وإنشاء وتجديد وصيانة مستمرة لحمامات السباحة — بسعر متفق عليه مسبقًا وضمان 100%." },
+    shortDesc: { en: "Custom pool design, construction, renovation, and ongoing maintenance, quoted up front with a 100% guarantee.", ar: "تصميم وإنشاء وتجديد وصيانة مستمرة لحمامات السباحة، بسعر متفق عليه مسبقًا وضمان 100%." },
     h4: { en: "Pool Design, Construction &amp; Maintenance", ar: "تصميم وإنشاء وصيانة حمامات السباحة" },
     longDesc: {
       en: "End-to-end swimming pool projects — design and 3D planning, excavation, shell construction, waterproofing, and tiling or mosaic finishes, including infinity-edge, overflow, and plunge pool designs. Installation covers filtration and pump systems, heating and chilling units, underwater lighting, jacuzzis and water features, plus surrounding decking, coping stones, and landscaping. We also handle renovation and resurfacing of ageing pools, leak detection and structural repair, tile and grout replacement, and equipment upgrades — backed by scheduled maintenance covering cleaning, water testing and chemical balancing, and filter servicing. From first design sketch to the final swim test, one licensed crew handles the entire project — no handoffs between contractors and no surprises on price.",
@@ -130,7 +130,7 @@ module.exports = [
       { src: "assets/images/garden-5.jpg", alt: { en: "Finished villa garden with manicured lawn, palm trees and flower beds", ar: "حديقة فيلا مكتملة بعشب مشذّب ونخيل وأحواض زهور" } }
     ],
     h3: { en: "Landscaping, Gardening &amp; Irrigation", ar: "تنسيق الحدائق والبستنة وأنظمة الري" },
-    shortDesc: { en: "Garden design, planting, irrigation, and year-round upkeep — transparent pricing, 100% guarantee.", ar: "تصميم حدائق وزراعة وري وصيانة مستمرة طوال العام — تسعير شفاف وضمان 100%." },
+    shortDesc: { en: "Garden design, planting, irrigation, and year-round upkeep, with transparent pricing and a 100% guarantee.", ar: "تصميم حدائق وزراعة وري وصيانة مستمرة طوال العام، بتسعير شفاف وضمان 100%." },
     h4: { en: "Landscaping &amp; Irrigation", ar: "تنسيق الحدائق والري" },
     longDesc: {
       en: "Complete garden and landscaping work — design and soft landscaping, natural lawns and artificial grass, tree, shrub and seasonal flower planting, plus hard landscaping such as pathways, pergolas, decking, and decorative gravel. Irrigation covers full system design and installation, automatic sprinkler and drip-line setup, smart timers and controllers, pump and valve fitting, and repair of leaks, blockages, and broken sprinkler heads. Ongoing maintenance includes mowing, hedge and tree trimming, weed and pest control, fertilisation, seasonal replanting, and irrigation system checks. Our own licensed team handles design through to ongoing upkeep, so the same crew that planted your garden is the one maintaining it.",
@@ -155,7 +155,7 @@ module.exports = [
       { src: "assets/images/door-window-5.jpg", alt: { en: "Installed aluminium door and window system opening onto a garden", ar: "نظام أبواب ونوافذ ألمنيوم مُركّب يفتح على حديقة" } }
     ],
     h3: { en: "Custom Doors &amp; Windows", ar: "الأبواب والنوافذ المخصصة" },
-    shortDesc: { en: "Custom doors and windows — designed, installed, replaced, or repaired, with a clear price and 100% guarantee.", ar: "أبواب ونوافذ مخصصة — تصميم وتركيب واستبدال وإصلاح، بتسعير شفاف وضمان 100%." },
+    shortDesc: { en: "Custom doors and windows, designed, installed, replaced, or repaired, with a clear price and 100% guarantee.", ar: "أبواب ونوافذ مخصصة، تصميم وتركيب واستبدال وإصلاح، بتسعير شفاف وضمان 100%." },
     h4: { en: "Custom Doors &amp; Window Installation", ar: "تصميم أبواب وتركيب نوافذ مخصص" },
     longDesc: {
       en: "Custom design, build, and installation of front, interior, and sliding doors, plus installation, replacement, and repair of aluminium, uPVC, sliding, casement, and double-glazed windows — built for durability, weather protection, and a precise fit. Every door and window is fitted by our own licensed, background-checked technicians, with a single point of contact from measurement to final fit.",
@@ -180,7 +180,7 @@ module.exports = [
       { src: "assets/images/shower-glass-1.jpg", alt: { en: "Technician installing a glass shower enclosure", ar: "فني يركّب حاجز زجاجي للحمام" } }
     ],
     h3: { en: "Custom Glass &amp; Mirror Work", ar: "أعمال الزجاج والمرايا المخصصة" },
-    shortDesc: { en: "Shower glass, mirrors, partitions, and custom glass work — transparent pricing, 100% guarantee.", ar: "زجاج الحمام والمرايا والفواصل وأعمال الزجاج المخصصة — تسعير شفاف وضمان 100%." },
+    shortDesc: { en: "Shower glass, mirrors, partitions, and custom glass work, with transparent pricing and a 100% guarantee.", ar: "زجاج الحمام والمرايا والفواصل وأعمال الزجاج المخصصة، بتسعير شفاف وضمان 100%." },
     h4: { en: "Custom Glass Fabrication &amp; Installation", ar: "تصنيع وتركيب زجاج مخصص" },
     longDesc: {
       en: "Custom glass fabrication and installation for shower enclosures, mirrors, partitions, balustrades and railings, tabletops and shelving, and safety or security glass — measured and fitted to the exact space, not off a fixed catalogue. Measured, fabricated, and fitted by our own licensed team — one point of contact, with no subcontractors passing the job around.",
@@ -202,7 +202,7 @@ module.exports = [
       { src: "assets/images/tinting-5.jpg", alt: { en: "Installer smoothing tint film with a squeegee", ar: "فني تركيب يمسح فيلم التظليل بممسحة" } }
     ],
     h3: { en: "Window Tinting &amp; Privacy/Protection Film", ar: "تظليل النوافذ وأفلام الخصوصية والحماية" },
-    shortDesc: { en: "Heat-rejection, privacy, and security films applied to villa and apartment glass — transparent pricing, 100% guarantee.", ar: "أفلام عازلة للحرارة وخصوصية وحماية تُركّب على زجاج الفلل والشقق — تسعير شفاف وضمان 100%." },
+    shortDesc: { en: "Heat-rejection, privacy, and security films applied to villa and apartment glass, with transparent pricing and a 100% guarantee.", ar: "أفلام عازلة للحرارة وخصوصية وحماية تُركّب على زجاج الفلل والشقق، بتسعير شفاف وضمان 100%." },
     h4: { en: "Home Window Film &amp; Tinting", ar: "أفلام وتظليل نوافذ المنزل" },
     longDesc: {
       en: "Supply and installation of residential window films — heat-rejection and solar-control tint to cut cooling costs, UV-blocking film that stops furniture and flooring from fading, and glare-reduction film for bright rooms. Privacy options include one-way mirror, frosted, and decorative patterned film for bathrooms, partitions, and street-facing windows, plus safety and security film that holds glass together on impact. Every job includes glass preparation, precision cut-to-fit application, bubble-free finishing, and removal or replacement of old peeling tint. Applied by our own trained, background-checked technicians — a clear price agreed before we start, and covered by our 100% guarantee.",

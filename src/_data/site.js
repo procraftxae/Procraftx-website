@@ -43,9 +43,9 @@ module.exports = {
 
   hero: {
     eyebrow: { en: "Licensed · Insured · 9 specialties, 11 services", ar: "مرخّص · مؤمَّن · 9 تخصصات، 11 خدمة" },
-    h1: { en: "Bespoke Interior Design, Custom Furniture &amp; Complete Home Solutions.", ar: "تصميم داخلي فاخر، أثاث مفصّل، وحلول متكاملة لمنزلك." },
+    h1: { en: "Interior Design, Custom Furniture &amp; Complete Home Solutions.", ar: "تصميم داخلي فاخر، أثاث مفصّل، وحلول متكاملة لمنزلك." },
     lead: {
-      en: "From luxury interior styling and custom-built furniture to outdoor majlis, swimming pools, and full home care. One trusted crew bringing your vision to life across Dubai, Sharjah, and Abu Dhabi — with upfront transparent pricing and a 100% guarantee.",
+      en: "From luxury interior styling and custom-built furniture to outdoor majlis, swimming pools, and full home care. One trusted crew bringing your vision to life across Dubai, Sharjah, and Abu Dhabi, with upfront transparent pricing and a 100% guarantee.",
       ar: "من التصميم الداخلي وتفصيل الأثاث والمفروشات حسب الطلب، إلى تنفيذ المجالس الخارجية، المسابح، وأعمال الصيانة الشاملة. فريق واحد موثوق في دبي والشارقة وأبوظبي، بتسعير واضح مسبقاً وضمان 100% على جميع الأعمال."
     },
     ctaBook: { en: "Book a Free Visit", ar: "احجز زيارة مجانية" },
@@ -80,8 +80,8 @@ module.exports = {
     title: { en: "All Custom Creations", ar: "كل الإبداعات المخصصة" },
     lead: { en: "Have something specific in mind? If it can be designed and built, we can do it.", ar: "عندك فكرة معينة في بالك؟ إذا كان بالإمكان تصميمها وتنفيذها، فنحن نقدر نسويها." },
     body: {
-      en: "Whatever you need that isn't on this list — custom-built storage, a bespoke feature wall, a one-off outdoor structure, or a modification to something you already own. Tell us the idea and we'll design it, quote it, and build it.",
-      ar: "أي شيء تحتاجه وغير موجود في هذه القائمة — خزائن مصنوعة حسب الطلب، أو جدار مميز بتصميم خاص، أو هيكل خارجي فريد، أو تعديل على شيء تملكه بالفعل. أخبرنا بالفكرة وسنصممها ونقدّم لك عرض السعر وننفّذها."
+      en: "Whatever you need that isn't on this list: custom-built storage, a custom-designed feature wall, a one-off outdoor structure, or a modification to something you already own. Tell us the idea and we'll design it, quote it, and build it.",
+      ar: "أي شيء تحتاجه وغير موجود في هذه القائمة: خزائن مصنوعة حسب الطلب، أو جدار مميز بتصميم خاص، أو هيكل خارجي فريد، أو تعديل على شيء تملكه بالفعل. أخبرنا بالفكرة وسنصممها ونقدّم لك عرض السعر وننفّذها."
     },
     dataService: { en: "All Custom Creations", ar: "كل الإبداعات المخصصة" }
   },
@@ -91,8 +91,8 @@ module.exports = {
     photoAlt: { en: "CraftX Home crew standing in front of a villa with their service van", ar: "طاقم CraftX Home أمام فيلا مع سيارة الخدمة" },
     h2: { en: "One trusted crew for everything your home needs.", ar: "فريق موثوق واحد لكل ما يحتاجه منزلك." },
     body: {
-      en: "Welcome to CraftX Home! Our mission is to give every home in Dubai, Sharjah and Abu Dhabi one trusted crew for everything it needs, instead of a different contractor for every job. We believe your home deserves the same care and attention to detail as any showroom — so our licensed, background-checked technicians handle it that way, backed by a 100% guarantee on every visit. Whether it's a leaking tap, a full furniture restoration, or a custom-built majlis, we quote fairly, show up on time, and get it right the first time.",
-      ar: "مرحبًا بك في CraftX Home! مهمتنا هي أن نمنح كل منزل في دبي والشارقة وأبوظبي فريقًا موثوقًا واحدًا لكل ما يحتاجه، بدلاً من مقاول مختلف لكل مهمة. نؤمن أن منزلك يستحق نفس العناية والاهتمام بالتفاصيل التي يحظى بها أي صالة عرض — لذا يتعامل فنيونا المرخّصون والمدقّق في خلفياتهم بهذه الروح، مدعومين بضمان 100% على كل زيارة. سواء كانت حنفية تسرّب، أو ترميم أثاث كامل، أو مجلس مبني حسب الطلب، نقدّم عرض سعر عادل، ونصل في الوقت المحدد، وننجز العمل بشكل صحيح من أول مرة."
+      en: "Welcome to CraftX Home. Our mission is to give every home in Dubai, Sharjah and Abu Dhabi one trusted crew for everything it needs, instead of a different contractor for every job. We believe your home deserves the same care and attention to detail as any showroom, so our licensed, background-checked technicians handle it that way, backed by a 100% guarantee on every visit. Whether it's a leaking tap, a full furniture restoration, or a custom-built majlis, we quote fairly, show up on time, and get it right the first time.",
+      ar: "مرحبًا بك في CraftX Home. مهمتنا هي أن نمنح كل منزل في دبي والشارقة وأبوظبي فريقًا موثوقًا واحدًا لكل ما يحتاجه، بدلاً من مقاول مختلف لكل مهمة. نؤمن أن منزلك يستحق نفس العناية والاهتمام بالتفاصيل التي يحظى بها أي صالة عرض، لذا يتعامل فنيونا المرخّصون والمدقّق في خلفياتهم بهذه الروح، مدعومين بضمان 100% على كل زيارة. سواء كانت حنفية تسرّب، أو ترميم أثاث كامل، أو مجلس مبني حسب الطلب، نقدّم عرض سعر عادل، ونصل في الوقت المحدد، وننجز العمل بشكل صحيح من أول مرة."
     },
     cta: { en: "Chat on WhatsApp", ar: "تواصل عبر واتساب" }
   },
@@ -117,10 +117,10 @@ module.exports = {
     notesPlaceholder: { en: "Tell us what you're noticing...", ar: "أخبرنا بما لاحظته..." },
     submit: { en: "Request My Free Visit", ar: "اطلب زيارتي المجانية" },
     submitting: { en: "Opening WhatsApp…", ar: "جارٍ فتح واتساب…" },
-    confirm: { en: "We've opened WhatsApp with your request filled in — just hit send to confirm your booking.", ar: "لقد فتحنا واتساب مع طلبك جاهزًا — فقط اضغط إرسال لتأكيد حجزك." },
+    confirm: { en: "We've opened WhatsApp with your request filled in. Just hit send to confirm your booking.", ar: "لقد فتحنا واتساب مع طلبك جاهزًا. فقط اضغط إرسال لتأكيد حجزك." },
     getStartedEyebrow: { en: "Get Started", ar: "ابدأ الآن" },
     getStartedH2: { en: "Let's take a look before it becomes a bigger job.", ar: "دعنا نلقي نظرة قبل أن تتفاقم المشكلة." },
-    getStartedLead: { en: "Fill out the form and a real person will call to confirm your appointment — usually within the hour.", ar: "املأ النموذج وسيتصل بك شخص حقيقي لتأكيد موعدك — عادةً خلال ساعة." }
+    getStartedLead: { en: "Fill out the form and a real person will call to confirm your appointment, usually within the hour.", ar: "املأ النموذج وسيتصل بك شخص حقيقي لتأكيد موعدك، عادةً خلال ساعة." }
   },
 
   whatsappFloatAriaLabel: { en: "Chat on WhatsApp", ar: "تواصل عبر واتساب" },
@@ -128,7 +128,7 @@ module.exports = {
   skipLink: { en: "Skip to content", ar: "تخطَّ إلى المحتوى" },
 
   footer: {
-    tagline: { en: "One trusted crew for everything your home needs — transparent pricing and a 100% guarantee on every job.", ar: "فريق موثوق واحد لكل ما يحتاجه منزلك — أسعار شفافة وضمان 100% على كل عمل." },
+    tagline: { en: "One trusted crew for everything your home needs, with transparent pricing and a 100% guarantee on every job.", ar: "فريق موثوق واحد لكل ما يحتاجه منزلك، بأسعار شفافة وضمان 100% على كل عمل." },
     quickLinksTitle: { en: "Quick Links", ar: "روابط سريعة" },
     servicesTitle: { en: "Our Services", ar: "خدماتنا" },
     specialtiesTitle: { en: "Our Specialties", ar: "تخصصاتنا" },

@@ -5,12 +5,12 @@ module.exports = [
 {
   titleEn: "Booking &amp; Business", titleAr: "الحجز والأعمال", anchor: null, linkEn: null, linkAr: null,
   questions: [
-    {qEn:"Do you charge for the initial quote?", aEn:"No. The walkthrough and quote are free — you only pay once you approve the price, with no obligation to book with us afterward.",
-     qAr:"هل تتقاضون رسومًا مقابل عرض السعر الأولي؟", aAr:"لا. المعاينة وعرض السعر مجانيان — تدفع فقط بعد موافقتك على السعر، دون أي التزام بالحجز معنا لاحقًا."},
+    {qEn:"Do you charge for the initial quote?", aEn:"No. The walkthrough and quote are free, and you only pay once you approve the price, with no obligation to book with us afterward.",
+     qAr:"هل تتقاضون رسومًا مقابل عرض السعر الأولي؟", aAr:"لا. المعاينة وعرض السعر مجانيان، وتدفع فقط بعد موافقتك على السعر، دون أي التزام بالحجز معنا لاحقًا."},
     {qEn:"Are your technicians licensed and insured?", aEn:"Yes. Every technician we send is licensed for their trade, background-checked, and covered by liability insurance, so you're protected from the first knock on the door.",
      qAr:"هل الفنيون لديكم مرخّصون ومؤمَّنون؟", aAr:"نعم. كل فني نرسله مرخّص في مجاله، وتم التحقق من خلفيته، ومغطى بتأمين المسؤولية، فأنت محمي منذ أول طرقة على الباب."},
-    {qEn:"What areas do you service?", aEn:"We're based in Dubai, Sharjah and Abu Dhabi. There's no fixed service radius — call or WhatsApp us with your location and we'll confirm we can get a technician to you.",
-     qAr:"ما هي المناطق التي تغطونها؟", aAr:"نحن مقرّنا في دبي والشارقة وأبوظبي. لا يوجد نطاق خدمة محدد — اتصل بنا أو راسلنا على واتساب بموقعك وسنؤكد لك إمكانية وصول فني إليك."},
+    {qEn:"What areas do you service?", aEn:"We're based in Dubai, Sharjah and Abu Dhabi. There's no fixed service radius, so call or WhatsApp us with your location and we'll confirm we can get a technician to you.",
+     qAr:"ما هي المناطق التي تغطونها؟", aAr:"نحن مقرّنا في دبي والشارقة وأبوظبي. لا يوجد نطاق خدمة محدد، فقط اتصل بنا أو راسلنا على واتساب بموقعك وسنؤكد لك إمكانية وصول فني إليك."},
     {qEn:"How quickly can someone come out?", aEn:"Most requests get an appointment within the same week, and many are same-visit once a technician is on site. Call or WhatsApp us and we'll give you the next available slot.",
      qAr:"ما مدى سرعة وصول أحد الفنيين؟", aAr:"تحصل معظم الطلبات على موعد خلال نفس الأسبوع، والعديد منها يُنجز في نفس الزيارة بمجرد وصول الفني. اتصل بنا أو راسلنا على واتساب وسنمنحك أقرب موعد متاح."},
     {qEn:"How do I find out what a job will cost?", aEn:"Every home and job is different, so we don't publish flat rates. Send us the details on WhatsApp or by phone and we'll get back to you with a clear price before any work starts.",
