@@ -10,7 +10,7 @@
     {% endfor %}
   </div>
   {% if g.anchor %}
-  <a class="faq-group-link" href="index.html#{{ g.anchor }}">{{ (g.linkAr if lang == "ar" else g.linkEn) | safe }} {{ "&rarr;" | safe if lang == "en" else "&larr;" | safe }}</a>
+  <a class="faq-group-link" href="./#{{ g.anchor }}">{{ (g.linkAr if lang == "ar" else g.linkEn) | safe }} {{ "&rarr;" | safe if lang == "en" else "&larr;" | safe }}</a>
   {% endif %}
 </div>
 {% endmacro %}

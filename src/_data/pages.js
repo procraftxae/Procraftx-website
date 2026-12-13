@@ -229,8 +229,8 @@ module.exports = {
       {
         h2: { en: "Get an exact price for your villa", ar: "احصل على سعر دقيق لفيلتك" },
         body: {
-          en: "The ranges above are general market context, not a quote. For an exact price, book a free site visit — we'll look at your space and send a clear, agreed price before any work starts. See our <a href=\"swimming-pools.html\">swimming pool construction &amp; design page</a> for what's included.",
-          ar: "النطاقات أعلاه معلومات عامة عن السوق، ليست عرض سعر. للحصول على سعر دقيق، احجز زيارة موقع مجانية — سنعاين مساحتك ونرسل لك سعرًا واضحًا متفق عليه قبل بدء أي عمل. راجع <a href=\"swimming-pools.html\">صفحة بناء وتصميم المسابح</a> لمعرفة ما يشمله العمل."
+          en: "The ranges above are general market context, not a quote. For an exact price, book a free site visit — we'll look at your space and send a clear, agreed price before any work starts. See our <a href=\"swimming-pools\">swimming pool construction &amp; design page</a> for what's included.",
+          ar: "النطاقات أعلاه معلومات عامة عن السوق، ليست عرض سعر. للحصول على سعر دقيق، احجز زيارة موقع مجانية — سنعاين مساحتك ونرسل لك سعرًا واضحًا متفق عليه قبل بدء أي عمل. راجع <a href=\"swimming-pools\">صفحة بناء وتصميم المسابح</a> لمعرفة ما يشمله العمل."
         }
       }
     ]
@@ -302,8 +302,8 @@ module.exports = {
       {
         h2: { en: "When to book a service visit", ar: "متى تحجز زيارة صيانة" },
         body: {
-          en: "If you noticed any two of the signs above, or it's simply been over a year since the last service, book a visit before summer rather than during it — AC technicians are busiest exactly when units are most likely to fail. See our <a href=\"core-home-maintenance.html\">AC, plumbing &amp; electrical maintenance page</a> for what a service visit covers.",
-          ar: "إذا لاحظت أي علامتين من الأعلى، أو مرّ أكثر من عام منذ آخر صيانة، احجز زيارة قبل الصيف لا خلاله — فنيو التكييف يكونون في أكثر فتراتهم انشغالًا تحديدًا عندما تكون الوحدات أكثر عرضة للتعطل. راجع <a href=\"core-home-maintenance.html\">صفحة صيانة التكييف والسباكة والكهرباء</a> لمعرفة ما تشمله زيارة الصيانة."
+          en: "If you noticed any two of the signs above, or it's simply been over a year since the last service, book a visit before summer rather than during it — AC technicians are busiest exactly when units are most likely to fail. See our <a href=\"core-home-maintenance\">AC, plumbing &amp; electrical maintenance page</a> for what a service visit covers.",
+          ar: "إذا لاحظت أي علامتين من الأعلى، أو مرّ أكثر من عام منذ آخر صيانة، احجز زيارة قبل الصيف لا خلاله — فنيو التكييف يكونون في أكثر فتراتهم انشغالًا تحديدًا عندما تكون الوحدات أكثر عرضة للتعطل. راجع <a href=\"core-home-maintenance\">صفحة صيانة التكييف والسباكة والكهرباء</a> لمعرفة ما تشمله زيارة الصيانة."
         }
       }
     ]

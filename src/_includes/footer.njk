@@ -1,8 +1,8 @@
-{% set homeHref = "index.html" if offHome else "#top" %}
-{% set servicesHref = "index.html#services" if offHome else "#services" %}
-{% set specialtiesHref = "index.html#specialties" if offHome else "#specialties" %}
-{% set aboutHref = "index.html#about" if offHome else "#about" %}
-{% set contactHref = "index.html#contact" if offHome else "#contact" %}
+{% set homeHref = "./" if offHome else "#top" %}
+{% set servicesHref = "./#services" if offHome else "#services" %}
+{% set specialtiesHref = "./#specialties" if offHome else "#specialties" %}
+{% set aboutHref = "./#about" if offHome else "#about" %}
+{% set contactHref = "./#contact" if offHome else "#contact" %}
 {% set shinexAutosHref = "https://www.shinexautos.com/ar/" if isAr else "https://www.shinexautos.com/" %}
 <footer class="site-footer">
   <div class="wrap footer-grid">
@@ -25,8 +25,8 @@
         <li><a href="{{ specialtiesHref }}">{{ site.nav.specialties[lang] | safe }}</a></li>
         <li><a href="{{ servicesHref }}">{{ site.nav.services[lang] | safe }}</a></li>
         <li><a href="{{ aboutHref }}">{{ site.footer.aboutLink[lang] | safe }}</a></li>
-        <li><a href="portfolio.html">{{ site.footer.portfolioLink[lang] | safe }}</a></li>
-        <li><a href="faq.html">{{ site.nav.faqs[lang] | safe }}</a></li>
+        <li><a href="portfolio">{{ site.footer.portfolioLink[lang] | safe }}</a></li>
+        <li><a href="faq">{{ site.nav.faqs[lang] | safe }}</a></li>
         <li><a href="{{ contactHref }}">{{ site.footer.contactLink[lang] | safe }}</a></li>
       </ul>
     </div>
@@ -35,7 +35,7 @@
       <h3>{{ site.footer.servicesTitle[lang] | safe }}</h3>
       <ul>
         {% for cat in services.categories %}
-        <li><a href="{{ cat.id }}.html">{{ cat.title[lang] | safe }}</a></li>
+        <li><a href="{{ cat.id }}">{{ cat.title[lang] | safe }}</a></li>
         {% endfor %}
       </ul>
     </div>
@@ -44,7 +44,7 @@
       <h3>{{ site.footer.specialtiesTitle[lang] | safe }}</h3>
       <ul>
         {% for sp in specialties %}
-        <li><a href="{{ sp.id }}.html">{{ sp.h3[lang] | safe }}</a></li>
+        <li><a href="{{ sp.id }}">{{ sp.h3[lang] | safe }}</a></li>
         {% endfor %}
       </ul>
     </div>
@@ -63,7 +63,7 @@
   <div class="footer-bottom">
     <div class="wrap">
       <p>&copy; {{ currentYear }} {{ site.business.name }}. {{ site.footer.rights[lang] | safe }}</p>
-      <a href="privacy-policy.html" class="footer-privacy-link">{{ site.footer.privacyLink[lang] | safe }}</a>
+      <a href="privacy-policy" class="footer-privacy-link">{{ site.footer.privacyLink[lang] | safe }}</a>
     </div>
     <!-- Soft cross-promotion to the owner's other business (sister brand),
          a muted footnote line rather than a nav item, so it doesn't compete

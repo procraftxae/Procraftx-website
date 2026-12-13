@@ -80,7 +80,7 @@ function buildOfferCatalog(lang) {
           "@type": "Service",
           name: deEnt(s.name[lang]),
           description: deEnt(detailContentData[s.id].metaDescription[lang]),
-          url: `${prefix}${s.id}.html`
+          url: `${prefix}${s.id}`
         }
       });
     });
@@ -88,13 +88,13 @@ function buildOfferCatalog(lang) {
   specialtiesData.forEach((sp) => {
     items.push({
       "@type": "Offer",
-      itemOffered: { "@type": "Service", name: deEnt(sp.h3[lang]), description: deEnt(sp.longDesc[lang]), url: `${prefix}${sp.id}.html` }
+      itemOffered: { "@type": "Service", name: deEnt(sp.h3[lang]), description: deEnt(sp.longDesc[lang]), url: `${prefix}${sp.id}` }
     });
   });
   const cc = siteData.customizeCard;
   items.push({
     "@type": "Offer",
-    itemOffered: { "@type": "Service", name: deEnt(cc.title[lang]), description: deEnt(cc.body[lang]), url: `${prefix}customize-works.html` }
+    itemOffered: { "@type": "Service", name: deEnt(cc.title[lang]), description: deEnt(cc.body[lang]), url: `${prefix}customize-works` }
   });
   return items;
 }
@@ -158,7 +158,7 @@ module.exports = function (eleventyConfig) {
 
   eleventyConfig.addFilter("articleJsonLd", function (pageKey, lang) {
     const p = pagesData[pageKey];
-    const url = `https://www.craftxhome.com/${lang === "ar" ? "ar/" : ""}${p.slug}.html`;
+    const url = `https://www.craftxhome.com/${lang === "ar" ? "ar/" : ""}${p.slug}`;
     const obj = {
       "@context": "https://schema.org",
       "@type": "Article",
@@ -181,7 +181,7 @@ module.exports = function (eleventyConfig) {
     const prefix = `https://www.craftxhome.com/${lang === "ar" ? "ar/" : ""}`;
     const itemListElement = [
       { "@type": "ListItem", position: 1, name: siteData.detailPage.breadcrumbHome[lang], item: prefix },
-      { "@type": "ListItem", position: 2, name: lang === "ar" ? p.heroH1.ar : deEnt(p.heroH1.en), item: `${prefix}${p.slug}.html` }
+      { "@type": "ListItem", position: 2, name: lang === "ar" ? p.heroH1.ar : deEnt(p.heroH1.en), item: `${prefix}${p.slug}` }
     ];
     return JSON.stringify(
       { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement },
@@ -222,7 +222,7 @@ module.exports = function (eleventyConfig) {
       provider: BUSINESS_REF,
       areaServed: buildAreaServed(lang),
       inLanguage: lang,
-      url: `https://www.craftxhome.com/${lang === "ar" ? "ar/" : ""}${topic.id}.html`
+      url: `https://www.craftxhome.com/${lang === "ar" ? "ar/" : ""}${topic.id}`
     };
     return JSON.stringify(obj, null, 2);
   });
@@ -240,14 +240,14 @@ module.exports = function (eleventyConfig) {
         "@type": "ListItem",
         position: 2,
         name: lang === "ar" ? category.h3.ar : deEnt(category.h3.en),
-        item: `${prefix}${category.id}.html`
+        item: `${prefix}${category.id}`
       });
     }
     itemListElement.push({
       "@type": "ListItem",
       position: itemListElement.length + 1,
       name: lang === "ar" ? topic.h3.ar : deEnt(topic.h3.en),
-      item: `${prefix}${topic.id}.html`
+      item: `${prefix}${topic.id}`
     });
     const obj = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement };
     return JSON.stringify(obj, null, 2);
@@ -281,9 +281,9 @@ module.exports = function (eleventyConfig) {
     return relatedIds
       .map((id) => {
         const topic = detailTopicsData.find((t) => t.id === id);
-        if (topic) return { href: topic.id + ".html", label: topic.h3[lang] };
+        if (topic) return { href: topic.id, label: topic.h3[lang] };
         const guide = pagesData[id]; // id may be a guide page key, e.g. "poolCostGuide"
-        if (guide && guide.slug) return { href: guide.slug + ".html", label: guide.heroH1[lang] };
+        if (guide && guide.slug) return { href: guide.slug, label: guide.heroH1[lang] };
         return null;
       })
       .filter(Boolean);

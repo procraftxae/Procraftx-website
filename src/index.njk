@@ -132,7 +132,7 @@ permalink: "{% if lang == 'ar' %}ar/index.html{% else %}index.html{% endif %}"
             <p>{{ site.customizeCard.lead[lang] | safe }}</p>
             <p>{{ site.customizeCard.body[lang] | safe }}</p>
             <a href="#contact" class="btn btn-red" data-service="{{ site.customizeCard.dataService[lang] | safe }}">{{ "Request quote" if lang == "en" else "اطلب عرض سعر" }} <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
-            <a href="customize-works.html" class="link link-secondary customize-learn-more card-link">{{ site.detailPage.learnMore[lang] | safe }} <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+            <a href="customize-works" class="link link-secondary customize-learn-more card-link">{{ site.detailPage.learnMore[lang] | safe }} <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
           </div>
         </article>
       </div>
@@ -148,7 +148,7 @@ permalink: "{% if lang == 'ar' %}ar/index.html{% else %}index.html{% endif %}"
     <!-- {{ cat.comment[lang] | safe }} -->
     <div class="category-block" id="{{ cat.id }}">
       <div class="category-head reveal">
-        <div><h3>{{ cat.title[lang] | safe }}</h3><a href="{{ cat.id }}.html" class="link link-secondary category-learn-more" aria-label="{{ (site.detailPage.learnMore[lang] ~ " — " ~ cat.title[lang]) | safe }}">{{ site.detailPage.learnMore[lang] | safe }} <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></div>
+        <div><h3>{{ cat.title[lang] | safe }}</h3><a href="{{ cat.id }}" class="link link-secondary category-learn-more" aria-label="{{ (site.detailPage.learnMore[lang] ~ " — " ~ cat.title[lang]) | safe }}">{{ site.detailPage.learnMore[lang] | safe }} <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></div>
       </div>
       <div class="subservice-grid">
         {% for s in cat.services %}
@@ -196,7 +196,7 @@ permalink: "{% if lang == 'ar' %}ar/index.html{% else %}index.html{% endif %}"
       </details>
       {% endfor %}
     </div>
-    <a href="faq.html" class="btn btn-red faq-preview-more reveal">{{ site.faqPreviewHead.more[lang] | safe }} <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+    <a href="faq" class="btn btn-red faq-preview-more reveal">{{ site.faqPreviewHead.more[lang] | safe }} <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
   </div>
 </section>
 

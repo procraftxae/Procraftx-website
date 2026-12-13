@@ -25,15 +25,15 @@ permalink: "{% if page.lang == 'ar' %}ar/{{ page.topic.id }}.html{% else %}{{ pa
 <meta name="theme-color" content="#000000">
 <title>{{ content.metaTitle[lang] | safe }}</title>
 <meta name="description" content="{{ content.metaDescription[lang] | safe }}">
-<link rel="canonical" href="https://www.craftxhome.com/{{ 'ar/' if isAr }}{{ topic.id }}.html">
-<link rel="alternate" hreflang="en" href="https://www.craftxhome.com/{{ topic.id }}.html">
-<link rel="alternate" hreflang="ar" href="https://www.craftxhome.com/ar/{{ topic.id }}.html">
-<link rel="alternate" hreflang="x-default" href="https://www.craftxhome.com/{{ topic.id }}.html">
+<link rel="canonical" href="https://www.craftxhome.com/{{ 'ar/' if isAr }}{{ topic.id }}">
+<link rel="alternate" hreflang="en" href="https://www.craftxhome.com/{{ topic.id }}">
+<link rel="alternate" hreflang="ar" href="https://www.craftxhome.com/ar/{{ topic.id }}">
+<link rel="alternate" hreflang="x-default" href="https://www.craftxhome.com/{{ topic.id }}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="CraftX Home">
 <meta property="og:title" content="{{ content.metaTitle[lang] | safe }}">
 <meta property="og:description" content="{{ content.metaDescription[lang] | safe }}">
-<meta property="og:url" content="https://www.craftxhome.com/{{ 'ar/' if isAr }}{{ topic.id }}.html">
+<meta property="og:url" content="https://www.craftxhome.com/{{ 'ar/' if isAr }}{{ topic.id }}">
 <meta property="og:image" content="{{ ogImage }}">
 <meta property="og:locale" content="{{ 'ar_AE' if isAr else 'en_AE' }}">
 <meta property="og:locale:alternate" content="{{ 'en_AE' if isAr else 'ar_AE' }}">
@@ -69,15 +69,15 @@ permalink: "{% if page.lang == 'ar' %}ar/{{ page.topic.id }}.html{% else %}{{ pa
   <div class="wrap">
     <div class="section-head reveal">
       {%- set parentCat = topic.categoryId | parentCategory if topic.categoryId else null -%}
-      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">{{ site.detailPage.breadcrumbHome[lang] | safe }}</a> / {% if parentCat %}<a href="{{ parentCat.id }}.html">{{ parentCat.h3[lang] | safe }}</a> / {% endif %}<span>{{ topic.h3[lang] | safe }}</span></nav>
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="./">{{ site.detailPage.breadcrumbHome[lang] | safe }}</a> / {% if parentCat %}<a href="{{ parentCat.id }}">{{ parentCat.h3[lang] | safe }}</a> / {% endif %}<span>{{ topic.h3[lang] | safe }}</span></nav>
       <span class="eyebrow">{{ topic.h3[lang] | safe }}</span>
       <h1>{{ content.h1[lang] | safe }}</h1>
-      <a href="index.html#specialties" class="detail-breadth-badge">{{ site.detailPage.breadthBadge[lang] | safe }} <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+      <a href="./#specialties" class="detail-breadth-badge">{{ site.detailPage.breadthBadge[lang] | safe }} <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
     </div>
 
     {% if content.guideLink %}
     {% set guide = pages[content.guideLink] %}
-    <a href="{{ guide.slug }}.html" class="guide-callout reveal">
+    <a href="{{ guide.slug }}" class="guide-callout reveal">
       <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 17h.01M12 13.5a1.5 1.5 0 0 1 1-1.41c.84-.3 1.5-1.07 1.5-2.09a2.5 2.5 0 0 0-5 0"/><circle cx="12" cy="12" r="9"/></svg>
       <span><b>{{ site.detailPage.guideCalloutLabel[lang] | safe }}:</b> {{ guide.heroH1[lang] | safe }}</span>
       <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>

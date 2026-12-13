@@ -20,15 +20,15 @@ permalink: "{% if lang == 'ar' %}ar/faq.html{% else %}faq.html{% endif %}"
 <meta name="theme-color" content="#000000">
 <title>{{ pages.faq.title[lang] | safe }}</title>
 <meta name="description" content="{{ pages.faq.description[lang] | safe }}">
-<link rel="canonical" href="https://www.craftxhome.com/{{ 'ar/' if isAr }}faq.html">
-<link rel="alternate" hreflang="en" href="https://www.craftxhome.com/faq.html">
-<link rel="alternate" hreflang="ar" href="https://www.craftxhome.com/ar/faq.html">
-<link rel="alternate" hreflang="x-default" href="https://www.craftxhome.com/faq.html">
+<link rel="canonical" href="https://www.craftxhome.com/{{ 'ar/' if isAr }}faq">
+<link rel="alternate" hreflang="en" href="https://www.craftxhome.com/faq">
+<link rel="alternate" hreflang="ar" href="https://www.craftxhome.com/ar/faq">
+<link rel="alternate" hreflang="x-default" href="https://www.craftxhome.com/faq">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="CraftX Home">
 <meta property="og:title" content="{{ pages.faq.ogTitle[lang] | safe }}">
 <meta property="og:description" content="{{ pages.faq.ogDescription[lang] | safe }}">
-<meta property="og:url" content="https://www.craftxhome.com/{{ 'ar/' if isAr }}faq.html">
+<meta property="og:url" content="https://www.craftxhome.com/{{ 'ar/' if isAr }}faq">
 <meta property="og:image" content="https://www.craftxhome.com/assets/images/logos/craftx-home-google-ads-1200.png">
 <meta property="og:locale" content="{{ 'ar_AE' if isAr else 'en_AE' }}">
 <meta property="og:locale:alternate" content="{{ 'en_AE' if isAr else 'ar_AE' }}">
@@ -80,7 +80,7 @@ permalink: "{% if lang == 'ar' %}ar/faq.html{% else %}faq.html{% endif %}"
           <p class="lead">{{ pages.faq.closingLead[lang] | safe }}</p>
           <div class="hero-ctas">
             <a href="{{ site.business.whatsapp }}" class="btn btn-red" target="_blank" rel="noopener">{{ pages.faq.closingChat[lang] | safe }}</a>
-            <a href="index.html#contact" class="btn btn-outline">{{ pages.faq.closingBook[lang] | safe }}</a>
+            <a href="./#contact" class="btn btn-outline">{{ pages.faq.closingBook[lang] | safe }}</a>
           </div>
         </div>
       </div>

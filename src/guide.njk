@@ -21,15 +21,15 @@ permalink: "{% if page.lang == 'ar' %}ar/{{ pages[page.pageKey].slug }}.html{% e
 <meta name="theme-color" content="#000000">
 <title>{{ g.title[lang] | safe }}</title>
 <meta name="description" content="{{ g.description[lang] | safe }}">
-<link rel="canonical" href="https://www.craftxhome.com/{{ 'ar/' if isAr }}{{ g.slug }}.html">
-<link rel="alternate" hreflang="en" href="https://www.craftxhome.com/{{ g.slug }}.html">
-<link rel="alternate" hreflang="ar" href="https://www.craftxhome.com/ar/{{ g.slug }}.html">
-<link rel="alternate" hreflang="x-default" href="https://www.craftxhome.com/{{ g.slug }}.html">
+<link rel="canonical" href="https://www.craftxhome.com/{{ 'ar/' if isAr }}{{ g.slug }}">
+<link rel="alternate" hreflang="en" href="https://www.craftxhome.com/{{ g.slug }}">
+<link rel="alternate" hreflang="ar" href="https://www.craftxhome.com/ar/{{ g.slug }}">
+<link rel="alternate" hreflang="x-default" href="https://www.craftxhome.com/{{ g.slug }}">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="CraftX Home">
 <meta property="og:title" content="{{ g.ogTitle[lang] | safe }}">
 <meta property="og:description" content="{{ g.ogDescription[lang] | safe }}">
-<meta property="og:url" content="https://www.craftxhome.com/{{ 'ar/' if isAr }}{{ g.slug }}.html">
+<meta property="og:url" content="https://www.craftxhome.com/{{ 'ar/' if isAr }}{{ g.slug }}">
 <meta property="og:image" content="https://www.craftxhome.com/assets/images/logos/craftx-home-google-ads-1200.png">
 <meta property="og:locale" content="{{ 'ar_AE' if isAr else 'en_AE' }}">
 <meta property="og:locale:alternate" content="{{ 'en_AE' if isAr else 'ar_AE' }}">
@@ -62,7 +62,7 @@ permalink: "{% if page.lang == 'ar' %}ar/{{ pages[page.pageKey].slug }}.html{% e
 <section class="section">
   <div class="wrap">
     <div class="section-head reveal">
-      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">{{ site.detailPage.breadcrumbHome[lang] | safe }}</a> / <span>{{ g.heroH1[lang] | safe }}</span></nav>
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="./">{{ site.detailPage.breadcrumbHome[lang] | safe }}</a> / <span>{{ g.heroH1[lang] | safe }}</span></nav>
       <span class="eyebrow">{{ g.heroEyebrow[lang] | safe }}</span>
       <h1>{{ g.heroH1[lang] | safe }}</h1>
       <p>{{ g.lastUpdated[lang] | safe }}</p>
