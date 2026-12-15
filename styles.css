@@ -26,7 +26,17 @@
   ul{list-style:none;}
   .wrap{max-width:1240px;margin:0 auto;padding:0 32px;}
   h1,h2,h3,h4{font-family:'Montserrat',sans-serif;font-weight:500;line-height:1.18;letter-spacing:0.01em;color:var(--ink);}
-  h1,.section-head h2{text-transform:uppercase;font-weight:400;letter-spacing:0.04em;text-wrap:balance;}
+  /* .banner h2 (About Us) and .cta-section h2 previously fell back to the
+     plain h1,h2,h3,h4 rule above - no uppercase, no letter-spacing, weight
+     500 - while every other section-level h2 (Specialties/Services/FAQ,
+     all living under .section-head) got this uppercase+tracked treatment.
+     Both are genuine section headings at the same level, so they read as
+     weaker/less prominent next to their own body copy purely from missing
+     this treatment, not from being smaller in px (their own font-size
+     rules below are already equal to or bigger than .section-head h2's).
+     Added here rather than given their own separate rule so all four stay
+     driven by one definition. */
+  h1,.section-head h2,.banner h2,.cta-section h2{text-transform:uppercase;font-weight:400;letter-spacing:0.04em;text-wrap:balance;}
   .eyebrow{
     font-family:'Montserrat',sans-serif;font-weight:600;font-size:14px;letter-spacing:0.18em;
     text-transform:uppercase;color:var(--ink);display:inline-block;margin-bottom:10px;
