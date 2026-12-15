@@ -225,9 +225,22 @@
   .banner-media{position:relative;width:100%;aspect-ratio:1600/893;}
   .banner-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}
   .banner .content{position:relative;z-index:2;padding:32px;color:var(--ink);text-align:center;}
-  .banner .eyebrow{color:var(--red);}
   .banner h2{font-size:clamp(26px,3.4vw,38px);margin-bottom:16px;}
+  /* "About Us"/"FAQs" were a small 14px eyebrow span sitting above a
+     separate, longer sentence-style h2 - unlike Specialties/Services,
+     where the short label text itself IS the big h2. That split is why
+     they read as "small" even once the real (longer, overlooked) h2 got
+     the same uppercase/tracked treatment: the short label people expect
+     to be the heading never actually got upsized. Per the owner, these
+     two short labels are now the real <h2> (picking up the exact same
+     .banner h2/.section-head h2 + uppercase-rule treatment Specialties/
+     Services already use, no separate rule needed), and the former h2
+     sentence is a .lead paragraph bridging it and the body copy - a
+     3-tier heading/lead/body hierarchy instead of two competing
+     headings. */
   .banner p{color:var(--ink);margin:0 auto 26px;font-size:16px;max-width:640px;}
+  .banner .lead,
+  #faq-preview .lead{font-weight:600;font-size:18px;margin-bottom:12px;}
 
   /* ---------- TESTIMONIALS ---------- */
   .testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}

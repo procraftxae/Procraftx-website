@@ -171,8 +171,8 @@ permalink: "{% if lang == 'ar' %}ar/index.html{% else %}index.html{% endif %}"
         </picture>
       </div>
       <div class="content" id="about">
-        <span class="eyebrow">{{ site.about.eyebrow[lang] | safe }}</span>
-        <h2>{{ site.about.h2[lang] | safe }}</h2>
+        <h2>{{ site.about.eyebrow[lang] | safe }}</h2>
+        <p class="lead">{{ site.about.h2[lang] | safe }}</p>
         <p>{{ site.about.body[lang] | safe }}</p>
         <a href="{{ site.business.whatsapp }}" class="btn btn-red" target="_blank" rel="noopener">{{ site.about.cta[lang] | safe }}</a>
       </div>
@@ -185,8 +185,8 @@ permalink: "{% if lang == 'ar' %}ar/index.html{% else %}index.html{% endif %}"
 <section class="section" id="faq-preview">
   <div class="wrap">
     <div class="section-head reveal">
-      <span class="eyebrow">{{ site.faqPreviewHead.eyebrow[lang] | safe }}</span>
-      <h2>{{ site.faqPreviewHead.h2[lang] | safe }}</h2>
+      <h2>{{ site.faqPreviewHead.eyebrow[lang] | safe }}</h2>
+      <p class="lead">{{ site.faqPreviewHead.h2[lang] | safe }}</p>
     </div>
     <div class="faq-list">
       {% for q in faq[0].questions.slice(0, 6) %}
