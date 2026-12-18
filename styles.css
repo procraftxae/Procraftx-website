@@ -155,7 +155,12 @@
   .hero .bg{position:absolute;inset:-5% 0;will-change:transform;}
   .hero .bg::after{
     content:"";position:absolute;inset:0;
-    background:linear-gradient(100deg, rgba(10,10,8,0.62) 0%, rgba(10,10,8,0.4) 45%, rgba(10,10,8,0.1) 100%);
+    /* Was 0.62 -> 0.4 -> 0.1 across the whole width, which read as a dark,
+       black-and-white wash over the video. Now only the text side gets a
+       light tint (0.5 -> 0.22 -> clear by 75%) so the right half and the
+       footage itself stay bright; legibility comes from the text-shadow
+       on .hero-content below instead of a heavy scrim. */
+    background:linear-gradient(100deg, rgba(10,10,8,0.5) 0%, rgba(10,10,8,0.22) 40%, rgba(10,10,8,0) 75%);
   }
   .hero-video{width:100%;height:100%;object-fit:contain;background:var(--bg-soft);display:block;}
 
@@ -164,6 +169,7 @@
   .hero-content .eyebrow::after{background:rgba(255,255,255,0.6);}
   .hero-content h1{font-size:clamp(38px,5.6vw,64px);margin:14px 0 20px;color:#fff;}
   .hero-content p{font-size:17px;font-weight:300;color:rgba(255,255,255,0.88);max-width:520px;margin-bottom:34px;}
+  .hero-content h1,.hero-content p{text-shadow:0 2px 14px rgba(0,0,0,0.55),0 1px 4px rgba(0,0,0,0.6);}
   .hero-ctas{display:flex;gap:14px;flex-wrap:wrap;}
 
   /* top corner, not bottom: both bottom corners are permanently occupied by
@@ -702,11 +708,13 @@
     .hero-content{
       display:flex;flex-direction:column;justify-content:center;align-items:center;
       position:absolute;inset:0;max-width:none;text-align:center;
-      background:rgba(0,0,0,0.45);
     }
     .wrap.hero-content{padding:16px;}
     .hero-content .eyebrow,.hero-content p{display:none;}
-    .hero-content h1{font-size:24px;margin:0 0 14px;}
+    /* Was a full-hero rgba(0,0,0,0.45) overlay, which dimmed the whole
+       video. Now just a light chip behind the headline (plus the shared
+       text-shadow) so the footage stays bright. */
+    .hero-content h1{font-size:24px;margin:0 0 14px;padding:8px 14px;border-radius:14px;background:rgba(0,0,0,0.2);}
     .hero-content .hero-ctas .btn{padding:7px 14px;font-size:13px;}
     .hero-ctas a:last-child{display:none;}
     .trust-float{margin-top:0;}
