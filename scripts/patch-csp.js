@@ -38,7 +38,10 @@ for (const file of pages) {
   let match;
   let found = false;
   while ((match = scriptRe.exec(html))) {
-    const hash = crypto.createHash("sha256").update(match[1], "utf8").digest("base64");
+    // Hash what the browser will see: it normalises CRLF to LF, and Git
+    // commits LF, so a CRLF working copy (Windows) must not change the hash.
+    const body = match[1].replace(/\r\n?/g, "\n");
+    const hash = crypto.createHash("sha256").update(body, "utf8").digest("base64");
     hashes.push(hash);
     found = true;
   }
