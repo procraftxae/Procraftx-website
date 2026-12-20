@@ -1,5 +1,6 @@
 const fs = require("fs");
 const path = require("path");
+const crypto = require("crypto");
 const servicesData = require("./src/_data/services.js");
 const specialtiesData = require("./src/_data/specialties.js");
 const siteData = require("./src/_data/site.js");
@@ -115,6 +116,19 @@ module.exports = function (eleventyConfig) {
 
   eleventyConfig.addFilter("imageDims", imageDims);
   eleventyConfig.addFilter("webpSrc", (relSrc) => relSrc.replace(/\.jpe?g$/i, ".webp"));
+  // phone-sized copies made by scripts/make-image-sizes.py; used only while the
+  // source photo still matches the fingerprint recorded for it
+  const imageSizes = require("./scripts/image-sizes.json");
+  eleventyConfig.addFilter("webpSource", (relSrc, prefix, sizes) => {
+    const webp = prefix + relSrc.replace(/\.jpe?g$/i, ".webp");
+    const entry = imageSizes[relSrc];
+    const current = entry && entry.sha1 === crypto.createHash("sha1")
+      .update(fs.readFileSync(path.join(__dirname, relSrc))).digest("hex");
+    if (!current || !entry.widths.length) return `<source srcset="${webp}" type="image/webp">`;
+    const list = entry.widths.map((w) => `${webp.replace(/\.webp$/, `-${w}w.webp`)} ${w}w`);
+    list.push(`${webp} ${entry.full}w`);
+    return `<source srcset="${list.join(", ")}" sizes="${sizes}" type="image/webp">`;
+  });
   eleventyConfig.addGlobalData("currentYear", () => new Date().getFullYear());
 
   eleventyConfig.addFilter("indexJsonLd", function (lang) {

@@ -65,7 +65,7 @@ permalink: "{% if lang == 'ar' %}ar/faq.html{% else %}faq.html{% endif %}"
     </div>
 
     {% for g in faq %}
-    {{ faqGroup(g, lang, loop.index0) }}
+    {{ faqGroup(g, lang, loop.index0, 2) }}
     {% endfor %}
   </div>
 </section>

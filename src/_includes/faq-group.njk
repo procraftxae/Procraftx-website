@@ -1,6 +1,6 @@
-{% macro group(g, lang, groupIndex) %}
+{% macro group(g, lang, groupIndex, level=3) %}
 <div class="faq-group reveal">
-  <h3 class="faq-group-title">{{ (g.titleAr if lang == "ar" else g.titleEn) | safe }}</h3>
+  <h{{ level }} class="faq-group-title">{{ (g.titleAr if lang == "ar" else g.titleEn) | safe }}</h{{ level }}>
   <div class="faq-list">
     {% for q in g.questions %}
     <details class="faq-item reveal"{{ ' open' | safe if groupIndex == 0 and loop.first }}>

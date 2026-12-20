@@ -187,7 +187,7 @@ permalink: "{% if lang == 'ar' %}ar/index.html{% else %}index.html{% endif %}"
       <div class="banner-media">
         {% set dims = "assets/images/team-photo.jpg" | imageDims %}
         <picture>
-          <source srcset="{{ '../' if isAr }}assets/images/team-photo.webp" type="image/webp">
+          {{ "assets/images/team-photo.jpg" | webpSource('../' if isAr else '', '(max-width:1240px) 100vw, 1180px') | safe }}
           <img class="banner-photo" src="{{ '../' if isAr }}assets/images/team-photo.jpg" width="{{ dims.w }}" height="{{ dims.h }}" alt="{{ site.about.photoAlt[lang] | safe }}" loading="lazy" decoding="async">
         </picture>
       </div>

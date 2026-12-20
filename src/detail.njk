@@ -91,7 +91,7 @@ permalink: "{% if page.lang == 'ar' %}ar/{{ page.topic.id }}.html{% else %}{{ pa
         {% for img in topic.images %}
         {% set dims = img.src | imageDims %}
         <picture>
-          <source srcset="{{ '../' if isAr }}{{ img.src | webpSrc }}" type="image/webp">
+          {{ img.src | webpSource('../' if isAr else '', '(max-width:1240px) 100vw, 1180px') | safe }}
           <img src="{{ '../' if isAr }}{{ img.src }}" alt="{{ img.alt[lang] | safe }}" width="{{ dims.w }}" height="{{ dims.h }}"{{ ' fetchpriority="high"' | safe if loop.first }}{{ ' loading="lazy" decoding="async"' | safe if not loop.first }}{{ ' class="is-off"' | safe if not loop.first }}>
         </picture>
         {% endfor %}
@@ -122,7 +122,7 @@ permalink: "{% if page.lang == 'ar' %}ar/{{ page.topic.id }}.html{% else %}{{ pa
     {% if topic.services %}
     <div class="subservice-grid">
       {% for s in topic.services %}
-      {{ serviceCard(s, lang, site) }}
+      {{ serviceCard(s, lang, site, 3) }}
       {% endfor %}
     </div>
     {% endif %}

@@ -147,10 +147,11 @@
 
     const AUTO_ADVANCE_MS = 3000;
     let timer = null;
+    let keyboardInside = false;
     let paused = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     function startAuto(){
       stopAuto();
-      if(paused) return;
+      if(paused || keyboardInside) return;
       timer = setInterval(()=> show(current + 1), AUTO_ADVANCE_MS);
     }
     function stopAuto(){
@@ -167,6 +168,12 @@
 
     thumb.addEventListener('mouseenter', stopAuto);
     thumb.addEventListener('mouseleave', startAuto);
+    thumb.addEventListener('focusin', (e)=>{
+      if(e.target.matches(':focus-visible')){ keyboardInside = true; stopAuto(); }
+    });
+    thumb.addEventListener('focusout', (e)=>{
+      if(keyboardInside && !thumb.contains(e.relatedTarget)){ keyboardInside = false; startAuto(); }
+    });
 
     const isArPhotos = document.documentElement.lang === 'ar';
     const pauseBtn = document.createElement('button');

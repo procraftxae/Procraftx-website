@@ -41,6 +41,11 @@ rebuild. (`assets/js/main.js`/`faq.js`'s EN/AR dictionaries are a separate,
 smaller runtime mechanism for UI-chrome strings only, not page body copy —
 see TRAP 2 below.)
 
+**Photos:** browsers keep `assets/images/*` for a week (Cache-Control in
+`vercel.json`), so give a replaced photo a new filename if it must change for
+returning visitors at once. After adding or replacing a photo 1100px or wider,
+run `python scripts/make-image-sizes.py` (phone-sized copies), then build.
+
 Host: **Vercel**, account `procraftxae-2417` (login: `procraftx.ae@gmail.com`
 — unchanged by the rebrand), project `procraftx-website` (internal Vercel
 project id, kept as-is — not renamed to match the new brand). Domain

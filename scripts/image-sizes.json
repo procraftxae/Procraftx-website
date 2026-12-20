@@ -1,0 +1,98 @@
+{
+ "assets/images/door-window-1.jpg": {
+  "sha1": "12102572bf2e37edbeffc81369b474ee7c06fa3a",
+  "full": 1200,
+  "widths": [
+   800,
+   1080
+  ]
+ },
+ "assets/images/door-window-2.jpg": {
+  "sha1": "ffee682021b8fc6054f54b7b93141e8bf04016be",
+  "full": 1200,
+  "widths": [
+   800,
+   1080
+  ]
+ },
+ "assets/images/door-window-3.jpg": {
+  "sha1": "09f36908b8c6c1edac3d45b12558ee4b8566975e",
+  "full": 1200,
+  "widths": [
+   800,
+   1080
+  ]
+ },
+ "assets/images/door-window-4.jpg": {
+  "sha1": "eb689e6c667574991c9f3cafe5353999b420c7be",
+  "full": 1200,
+  "widths": [
+   800,
+   1080
+  ]
+ },
+ "assets/images/furniture-design-build-1.jpg": {
+  "sha1": "79067babb4e6c114c7d8c1ddb77486fa2674d486",
+  "full": 1600,
+  "widths": [
+   800,
+   1080
+  ]
+ },
+ "assets/images/furniture-design-build-2.jpg": {
+  "sha1": "91e673e13314214559be53b1f33ae1b743bbab62",
+  "full": 1600,
+  "widths": [
+   800,
+   1080
+  ]
+ },
+ "assets/images/furniture-design-build-3.jpg": {
+  "sha1": "684907affaf80353a8f6ecf210b5e0e4993ba93f",
+  "full": 1600,
+  "widths": [
+   800,
+   1080
+  ]
+ },
+ "assets/images/furniture-design-build-4.jpg": {
+  "sha1": "708d0c76f87c4d7943a6f469f576dc680f1bca6b",
+  "full": 1600,
+  "widths": [
+   800,
+   1080
+  ]
+ },
+ "assets/images/furniture-design-build-5.jpg": {
+  "sha1": "3b07cb7d087442272dbe96cc1c4de007826945fb",
+  "full": 1600,
+  "widths": [
+   800,
+   1080
+  ]
+ },
+ "assets/images/majlis-4.jpg": {
+  "sha1": "8b152741de8129f25dbf555d327ac28a43cbb27f",
+  "full": 1200,
+  "widths": [
+   800,
+   1080
+  ]
+ },
+ "assets/images/majlis-5.jpg": {
+  "sha1": "2b47218d2a19d77b12f215e01634609586913e18",
+  "full": 1200,
+  "widths": [
+   800,
+   1080
+  ]
+ },
+ "assets/images/team-photo.jpg": {
+  "sha1": "05982d028f698769093472606a3ff0dfce10d6f3",
+  "full": 1600,
+  "widths": [
+   800,
+   1080
+  ]
+ }
+}
