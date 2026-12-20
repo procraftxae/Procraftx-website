@@ -92,7 +92,7 @@ permalink: "{% if page.lang == 'ar' %}ar/{{ page.topic.id }}.html{% else %}{{ pa
         {% set dims = img.src | imageDims %}
         <picture>
           <source srcset="{{ '../' if isAr }}{{ img.src | webpSrc }}" type="image/webp">
-          <img src="{{ '../' if isAr }}{{ img.src }}" alt="{{ img.alt[lang] | safe }}" width="{{ dims.w }}" height="{{ dims.h }}"{{ ' fetchpriority="high"' | safe if loop.first }}{{ ' loading="lazy" decoding="async"' | safe if not loop.first }}{{ ' style="display:none"' | safe if not loop.first }}>
+          <img src="{{ '../' if isAr }}{{ img.src }}" alt="{{ img.alt[lang] | safe }}" width="{{ dims.w }}" height="{{ dims.h }}"{{ ' fetchpriority="high"' | safe if loop.first }}{{ ' loading="lazy" decoding="async"' | safe if not loop.first }}{{ ' class="is-off"' | safe if not loop.first }}>
         </picture>
         {% endfor %}
         {% if topic.images.length > 1 %}

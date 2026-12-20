@@ -42,7 +42,7 @@ module.exports = {
   },
 
   hero: {
-    eyebrow: { en: "Licensed · Insured · 9 specialties, 11 services", ar: "مرخّص · مؤمَّن · 9 تخصصات، 11 خدمة" },
+    eyebrow: { en: "Licensed · Insured · 9 specialties, 12 services", ar: "مرخّص · مؤمَّن · 9 تخصصات، 12 خدمة" },
     h1: { en: "Interior Design, Custom Furniture &amp; Complete Home Solutions.", ar: "تصميم داخلي فاخر، أثاث مفصّل، وحلول متكاملة لمنزلك." },
     lead: {
       en: "From luxury interior styling and custom-built furniture to outdoor majlis, swimming pools, and full home care. One trusted crew bringing your vision to life across Dubai, Sharjah, and Abu Dhabi, with upfront transparent pricing and a 100% guarantee.",
@@ -66,7 +66,7 @@ module.exports = {
   stats: [
     { count: 500, suffix: { en: "+", ar: "+" }, label: { en: "Projects &amp; work completed", ar: "مشروع وعمل مكتمل" } },
     { staticText: { en: "Transparent Pricing Upfront", ar: "تسعير شفاف مسبقًا" }, label: { en: "Full commitment to delivery timelines", ar: "التزام تام بمواعيد التسليم" } },
-    { count: 20, suffix: { en: "", ar: "" }, label: { en: "Engineering &amp; craft specialties", ar: "تخصصات هندسية وفنية" } }
+    { count: 9, suffix: { en: "", ar: "" }, label: { en: "Engineering &amp; craft specialties", ar: "تخصصات هندسية وفنية" } }
   ],
 
   servicesHead: {
@@ -112,6 +112,7 @@ module.exports = {
     addressLabel: { en: "Address", ar: "العنوان" },
     addressPlaceholder: { en: "Street, Area, City", ar: "الشارع، المنطقة، المدينة" },
     serviceLabel: { en: "Service needed", ar: "الخدمة المطلوبة" },
+    chooseService: { en: "Choose a service", ar: "اختر الخدمة" },
     notSure: { en: "Not sure yet", ar: "غير متأكد بعد" },
     notesLabel: { en: "What's going on?", ar: "ما هي المشكلة؟" },
     notesPlaceholder: { en: "Tell us what you're noticing...", ar: "أخبرنا بما لاحظته..." },
@@ -150,7 +151,7 @@ module.exports = {
   // process regardless of topic, reused rather than re-authored per page.
   detailPage: {
     breadcrumbHome: { en: "Home", ar: "الرئيسية" },
-    breadthBadge: { en: "9 Specialties, 11 Services", ar: "9 تخصصات، 11 خدمة" },
+    breadthBadge: { en: "9 Specialties, 12 Services", ar: "9 تخصصات، 12 خدمة" },
     guideCalloutLabel: { en: "Helpful guide", ar: "دليل مفيد" },
     whatsIncludedTitle: { en: "What's Included", ar: "ما الذي يشمله العمل" },
     processTitle: { en: "How It Works", ar: "كيف نعمل" },

@@ -9,7 +9,7 @@
             <span class="error-msg" id="nameErr" role="alert">{{ site.bookingForm.nameError[lang] | safe }}</span>
           </div>
           <div class="field" id="phoneField">
-            <label for="phone">{{ site.bookingForm.phoneLabel[lang] | safe }}</label><input id="phone" type="tel" dir="ltr" placeholder="{{ site.business.phoneDisplay }}" maxlength="20" autocomplete="tel" required aria-required="true" aria-describedby="phoneErr">
+            <label for="phone">{{ site.bookingForm.phoneLabel[lang] | safe }}</label><input id="phone" type="tel" dir="ltr" placeholder="05X XXX XXXX" maxlength="20" autocomplete="tel" required aria-required="true" aria-describedby="phoneErr">
             <span class="error-msg" id="phoneErr" role="alert">{{ site.bookingForm.phoneError[lang] | safe }}</span>
           </div>
         </div>
@@ -17,6 +17,7 @@
         <div class="field">
           <label for="service">{{ site.bookingForm.serviceLabel[lang] | safe }}</label>
           <select id="service">
+            <option value="">{{ site.bookingForm.chooseService[lang] | safe }}</option>
             {% for cat in services.categories %}
             <optgroup label="{{ cat.title[lang] | safe }}">
               {% for s in cat.services %}

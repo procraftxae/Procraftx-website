@@ -1,6 +1,6 @@
 module.exports = {
   index: {
-    title: { en: "Interior Design &amp; Home Maintenance Dubai, Sharjah &amp; Abu Dhabi | CraftX Home", ar: "تصميم داخلي وصيانة منزلية دبي والشارقة وأبوظبي | CraftX Home" },
+    title: { en: "Interior Design &amp; Home Maintenance Dubai, Sharjah &amp; Abu Dhabi", ar: "تصميم داخلي وصيانة منزلية دبي والشارقة وأبوظبي | CraftX Home" },
     description: {
       en: "Interior design, renovation, custom majlis, pools &amp; more — transparent pricing, 100% guarantee. Home specialties in Dubai, Sharjah &amp; Abu Dhabi. Call 050 791 7075.",
       ar: "تصميم داخلي، تجديد، مجالس مخصصة، مسابح والمزيد — تسعير شفاف وضمان 100%. تخصصات منزلية في دبي والشارقة وأبوظبي. اتصل 050 791 7075."
@@ -38,8 +38,8 @@ module.exports = {
     heroEyebrow: { en: "Good To Know", ar: "معلومات مفيدة" },
     heroH1: { en: "Questions we get a lot.", ar: "أسئلة نتلقاها كثيرًا." },
     heroLead: {
-      en: "From how we're set up to what to expect from each of our 20 services — the answers to what people ask us most.",
-      ar: "من طريقة عملنا إلى ما يمكن توقعه من كل خدمة من خدماتنا الـ20 — إجابات على أكثر ما يسألنا عنه عملاؤنا."
+      en: "From how we're set up to what to expect from each service and specialty — the answers to what people ask us most.",
+      ar: "من طريقة عملنا إلى ما يمكن توقعه من كل خدمة وتخصص لدينا — إجابات على أكثر ما يسألنا عنه عملاؤنا."
     },
     closingEyebrow: { en: "Still Have A Question?", ar: "لا يزال لديك سؤال؟" },
     closingH2: { en: "We're happy to talk it through.", ar: "يسعدنا أن نناقشه معك." },

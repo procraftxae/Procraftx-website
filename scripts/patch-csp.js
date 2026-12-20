@@ -45,7 +45,8 @@ for (const file of pages) {
     hashes.push(hash);
     found = true;
   }
-  if (!found) {
+  // the error page is noindex and deliberately carries no structured data
+  if (!found && file !== "404.html") {
     throw new Error(`No inline <script> block found in ${file} — expected a JSON-LD block.`);
   }
 }

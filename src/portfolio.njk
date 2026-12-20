@@ -58,10 +58,14 @@ permalink: "{% if lang == 'ar' %}ar/portfolio.html{% else %}portfolio.html{% end
 <section class="section">
   <div class="wrap">
     <div class="section-head reveal">
-      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="./">{{ site.detailPage.breadcrumbHome[lang] | safe }}</a> / <span>{{ p.heroH1[lang] | safe }}</span></nav>
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="./">{{ site.detailPage.breadcrumbHome[lang] | safe }}</a> / <span>{{ p.heroEyebrow[lang] | safe }}</span></nav>
+      {% if totalProjects == 0 %}
+      <h1>{{ p.heroEyebrow[lang] | safe }}</h1>
+      {% else %}
       <span class="eyebrow">{{ p.heroEyebrow[lang] | safe }}</span>
       <h1>{{ p.heroH1[lang] | safe }}</h1>
       <p>{{ p.heroLead[lang] | safe }}</p>
+      {% endif %}
     </div>
 
     {% if totalProjects == 0 %}

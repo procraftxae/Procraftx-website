@@ -141,14 +141,16 @@
     let current = 0;
     function show(i){
       current = (i + photos.length) % photos.length;
-      photos.forEach((p, pi)=> p.style.display = pi === current ? '' : 'none');
+      photos.forEach((p, pi)=> p.classList.toggle('is-off', pi !== current));
       dots.forEach((d, di)=> d.classList.toggle('active', di === current));
     }
 
     const AUTO_ADVANCE_MS = 3000;
     let timer = null;
+    let paused = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     function startAuto(){
       stopAuto();
+      if(paused) return;
       timer = setInterval(()=> show(current + 1), AUTO_ADVANCE_MS);
     }
     function stopAuto(){
@@ -165,6 +167,26 @@
 
     thumb.addEventListener('mouseenter', stopAuto);
     thumb.addEventListener('mouseleave', startAuto);
+
+    const isArPhotos = document.documentElement.lang === 'ar';
+    const pauseBtn = document.createElement('button');
+    pauseBtn.type = 'button';
+    pauseBtn.className = 'thumb-pause';
+    pauseBtn.innerHTML = '<svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14"/><rect x="14" y="5" width="4" height="14"/></svg><svg class="icon-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>';
+    function renderPause(){
+      pauseBtn.setAttribute('aria-pressed', String(paused));
+      pauseBtn.setAttribute('aria-label', paused
+        ? (isArPhotos ? 'تشغيل تقليب الصور' : 'Play photo slideshow')
+        : (isArPhotos ? 'إيقاف تقليب الصور' : 'Pause photo slideshow'));
+    }
+    pauseBtn.addEventListener('click', (e)=>{
+      e.preventDefault();
+      paused = !paused;
+      renderPause();
+      if(paused) stopAuto(); else startAuto();
+    });
+    renderPause();
+    thumb.appendChild(pauseBtn);
 
     show(0);
     startAuto();

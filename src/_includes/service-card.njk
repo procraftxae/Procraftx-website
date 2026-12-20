@@ -1,6 +1,6 @@
 {% macro card(s, lang, site) %}
 {% set isAr = lang == "ar" %}
-<article class="sub-card reveal">
+<article class="sub-card reveal" id="{{ s.id }}">
   <div class="thumb">
     {% set dims = s.img | imageDims %}
     <picture>

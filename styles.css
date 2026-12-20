@@ -162,6 +162,9 @@
     .header-cta{padding:8px 12px;font-size:13px;}
   }
 
+  /* the breadcrumb is a <nav> too: undo the header-bar layout it inherits */
+  nav.breadcrumb{display:block;padding:0;max-width:none;}
+
   /* ---------- HERO ---------- */
   .hero{position:relative;min-height:92vh;display:flex;align-items:center;overflow:hidden;}
   .hero .bg{position:absolute;inset:-5% 0;will-change:transform;}
@@ -183,6 +186,9 @@
   .hero-content p{font-size:17px;font-weight:300;color:rgba(255,255,255,0.88);max-width:520px;margin-bottom:34px;}
   .hero-content h1,.hero-content p{text-shadow:0 2px 14px rgba(0,0,0,0.55),0 1px 4px rgba(0,0,0,0.6);}
   .hero-ctas{display:flex;gap:14px;flex-wrap:wrap;}
+  @media (min-width:721px){
+    .hero-content::before{content:"";position:absolute;z-index:-1;top:56px;bottom:32px;left:-24px;right:-24px;background:rgba(10,10,8,0.62);border-radius:24px;}
+  }
 
   /* top corner, not bottom: both bottom corners are permanently occupied by
      the fixed WhatsApp/call buttons sitewide, and the hero is ~92vh tall so
@@ -204,13 +210,14 @@
   html[dir="rtl"] .hero-video-toggle{right:auto;left:24px;}
 
   /* full-size hero video reused on every non-homepage page (detail, faq,
-     guide, privacy, portfolio) — identical .hero treatment/height to the
-     homepage so it reads as the same premium full-bleed moment on every
-     page, just without the homepage's text overlay (no hero-content,
+     guide, privacy, portfolio) — same .hero treatment as the
+     homepage (shorter on desktop, so the title is visible at once), just without the homepage's text overlay (no hero-content,
      hero-chips, or trust-float on these pages — the page's own
      breadcrumb/H1 follows immediately after). No dark gradient either,
      since there's no overlaid text here to protect contrast for. */
   .hero-inner .bg::after{display:none;}
+  @media (min-width:721px){.hero-inner{min-height:0;height:52vh;}}
+  .hero-inner .hero-video{background:#fff;}
 
   .trust-float{position:relative;z-index:3;margin-top:-64px;}
   .trust-card{
@@ -381,6 +388,7 @@
   /* scroll-margin-top keeps deep-linked blocks (/#swimming-pools) clear of the
      ~71px sticky header, which would otherwise cover the heading on arrival */
   .category-block{margin-bottom:40px;scroll-margin-top:90px;}
+  .sub-card[id]{scroll-margin-top:90px;}
   .category-block:last-child{margin-bottom:0;}
   .category-head{display:flex;align-items:flex-start;gap:20px;margin-bottom:30px;padding-bottom:22px;border-bottom:1px solid var(--line);}
   .category-learn-more{
@@ -426,6 +434,8 @@
   .sub-card a.card-link::after{content:"";position:absolute;inset:0;}
   .sub-card a:not(.card-link),
   .sub-card button{position:relative;z-index:1;}
+  /* the rule above must not pull the slideshow arrows out of place */
+  .sub-card .thumb-nav{position:absolute;z-index:2;}
   .sub-card a.card-link:focus-visible{outline:none;}
   .sub-card:has(a.card-link:focus-visible){outline:2px solid var(--red);outline-offset:3px;}
   /* Full-bleed breakout: the card spans the full viewport width regardless of
@@ -484,6 +494,13 @@
 
   /* ---------- THUMB SLIDESHOW ---------- */
   .thumb-slideshow img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+  .thumb-slideshow img.is-off{display:none;}
+  .thumb-pause{position:absolute;top:8px;right:8px;z-index:2;width:28px;height:28px;border-radius:50%;background:rgba(10,10,8,0.55);border:none;display:flex;align-items:center;justify-content:center;cursor:pointer;color:#fff;}
+  .thumb-pause svg{width:12px;height:12px;}
+  .sub-card .thumb-pause{position:absolute;z-index:2;}
+  html[dir="rtl"] .thumb-pause{right:auto;left:8px;}
+  .thumb-pause .icon-play,.thumb-pause[aria-pressed="true"] .icon-pause{display:none;}
+  .thumb-pause[aria-pressed="true"] .icon-play{display:block;}
   .thumb-nav{
     position:absolute;top:50%;transform:translateY(-50%);z-index:2;
     width:28px;height:28px;border-radius:50%;background:rgba(10,10,8,0.55);border:none;
@@ -664,6 +681,27 @@
   html[dir="rtl"] .whatsapp-float{right:auto;left:24px;}
   html[dir="rtl"] .call-float{left:auto;right:24px;}
 
+  @media (max-width:720px){
+    .whatsapp-float,.call-float{width:46px;height:46px;bottom:12px;}
+    .whatsapp-float,html[dir="rtl"] .call-float{right:12px;}
+    .call-float,html[dir="rtl"] .whatsapp-float{left:12px;}
+    html[dir="rtl"] .call-float{left:auto;}
+    html[dir="rtl"] .whatsapp-float{right:auto;}
+    .whatsapp-float svg{width:23px;height:23px;}
+    .call-float svg{width:21px;height:21px;}
+    .footer-col a{display:inline-block;padding:5px 0;}
+  }
+
+  /* ---- 404 ---- */
+  .notfound{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:40px 20px;text-align:center;background:var(--ink);}
+  .notfound img{width:220px;height:auto;}
+  .notfound h1,.notfound h2,.notfound p{color:#fff;}
+  .notfound h2,.notfound [lang="ar"]{font-family:'Tajawal',sans-serif;}
+  .notfound [lang="ar"]{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:24px;}
+  .notfound-ctas{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;}
+  .notfound .btn-outline{color:#fff;border-color:rgba(255,255,255,0.6);}
+  .notfound .btn-red{background:var(--red);color:#fff;}
+
   /* ---- Footer ---- */
   .site-footer{background:var(--ink);color:rgba(255,255,255,0.72);margin-top:64px;}
   .footer-grid{
@@ -748,7 +786,7 @@
     /* Was a full-hero rgba(0,0,0,0.45) overlay, which dimmed the whole
        video. Now just a light chip behind the headline (plus the shared
        text-shadow) so the footage stays bright. */
-    .hero-content h1{font-size:24px;margin:0 0 14px;padding:8px 14px;border-radius:14px;background:rgba(0,0,0,0.2);}
+    .hero-content h1{font-size:24px;margin:0 0 14px;padding:8px 14px;border-radius:14px;background:rgba(10,10,8,0.62);}
     .hero-content .hero-ctas .btn{padding:7px 14px;font-size:13px;}
     .hero-ctas a:last-child{display:none;}
     .trust-float{margin-top:0;}

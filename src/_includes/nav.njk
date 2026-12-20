@@ -13,7 +13,7 @@
 {% set bookHref = "#contact" if (not offHome or hasContactForm) else "./#contact" %}
 <header>
   <nav>
-    <a class="logo" href="{{ logoHref }}"><img src="{{ '../' if isAr }}assets/images/logos/craftx-home-logo-transparent-dark.png" alt="CraftX Home" class="logo-img-nav"></a>
+    <a class="logo" href="{{ logoHref }}"><img src="{{ '../' if isAr }}assets/images/logos/craftx-home-logo-transparent-dark.png" alt="CraftX Home" width="2000" height="625" class="logo-img-nav"></a>
     <ul class="nav-links" id="navLinks">
       <li><a href="{{ specialtiesHref }}">{{ site.nav.specialties[lang] | safe }}</a></li>
       <li><a href="{{ servicesHref }}">{{ site.nav.services[lang] | safe }}</a></li>
