@@ -61,6 +61,7 @@ permalink: "{% if page.lang == 'ar' %}ar/{{ page.topic.id }}.html{% else %}{{ pa
 <a href="#main" class="skip-link">{{ site.skipLink[lang] | safe }}</a>
 
 {% set offHome = true %}
+{% set hasContactForm = true %}
 {% include "nav.njk" %}
 
 <main id="main">

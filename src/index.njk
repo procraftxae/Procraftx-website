@@ -160,6 +160,27 @@ permalink: "{% if lang == 'ar' %}ar/index.html{% else %}index.html{% endif %}"
   </div>
 </section>
 
+<section class="section tight-top" id="how-it-works">
+  <div class="wrap">
+    <div class="section-divider"><img src="{{ '../' if isAr }}assets/images/favicon.svg" width="34" height="34" alt="" loading="lazy"></div>
+    <div class="section-head reveal">
+      <h2 class="eyebrow">{{ site.detailPage.processTitle[lang] | safe }}</h2>
+    </div>
+    <ol class="how-row reveal">
+      {% for step in site.detailPage.processSteps %}
+      <li>
+        <span class="how-num">{{ loop.index }}</span>
+        <div>
+          <h3>{{ step.title[lang] | safe }}</h3>
+          <p>{{ step.desc[lang] | safe }}</p>
+        </div>
+      </li>
+      {% endfor %}
+    </ol>
+    <div class="how-cta reveal"><a href="#contact" class="btn btn-red">{{ site.hero.ctaBook[lang] | safe }}</a></div>
+  </div>
+</section>
+
 <section class="section tight-top">
   <div class="wrap">
     <div class="banner reveal" id="aboutBanner">
