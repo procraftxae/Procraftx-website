@@ -57,7 +57,7 @@ permalink: "{% if lang == 'ar' %}ar/index.html{% else %}index.html{% endif %}"
 
 <section class="hero" id="top">
   <div class="bg">
-    <video class="hero-video" id="heroVideo" autoplay muted loop playsinline preload="auto" disablePictureInPicture disableRemotePlayback width="1280" height="720" poster="{{ '../' if isAr }}assets/images/service-promo-poster.jpg" aria-label="{{ site.hero.videoAriaLabel[lang] | safe }}">
+    <video class="hero-video" id="heroVideo" autoplay muted loop playsinline preload="auto" disablePictureInPicture disableRemotePlayback width="1280" height="720" poster="{{ '../' if isAr }}assets/images/hero-workers-poster.jpg" aria-label="{{ site.hero.videoAriaLabel[lang] | safe }}">
       <source src="{{ '../assets/hero-workers.mp4' if isAr else 'assets/hero-workers.mp4' }}" type="video/mp4">
     </video>
   </div>

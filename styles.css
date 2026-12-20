@@ -815,3 +815,33 @@
        the way down on mobile. */
     .footer-bottom .wrap.footer-crosspromo-wrap{padding-bottom:100px;}
   }
+
+  /* ---------- NOTHING CUT OFF AT THE SCREEN EDGE ---------- */
+  /* .sub-card-wide is 100vw, which counts the scrollbar and so overshoots
+     by a few pixels; clip it here rather than let the page be wider */
+  main{overflow-x:clip;}
+  /* tablet: five footer columns need ~900px, so wrap them into three */
+  @media (min-width:721px) and (max-width:980px){
+    .footer-grid{grid-template-columns:repeat(3,minmax(0,1fr));}
+    .footer-col a{overflow-wrap:anywhere;}
+    /* keep the floating call/WhatsApp buttons off the last line */
+    .footer-bottom .wrap.footer-crosspromo-wrap{padding-bottom:100px;}
+  }
+  /* phones, Arabic: the longer labels were clipping the last nav link */
+  @media (max-width:720px){
+    html[lang="ar"] nav{padding:8px 8px;}
+    html[lang="ar"] .logo-img-nav{height:23px;}
+    html[lang="ar"] .nav-links{gap:6px;}
+    html[lang="ar"] .nav-links a{font-size:12px;}
+  }
+
+  /* very small phones (320-359px) */
+  @media (max-width:359px){
+    nav,html[lang="ar"] nav{padding:8px 6px;gap:5px;}
+    .logo-img-nav,html[lang="ar"] .logo-img-nav{height:20px;}
+    .nav-links,html[lang="ar"] .nav-links{gap:5px;}
+    .nav-links a,html[lang="ar"] .nav-links a{font-size:11px;letter-spacing:0;}
+    .lang-toggle{width:44px;padding:4px 2px;font-size:10px;}
+    .footer-grid > *{min-width:0;}
+    .footer-col a{overflow-wrap:anywhere;}
+  }
