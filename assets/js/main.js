@@ -45,11 +45,7 @@
     const video = document.getElementById('heroVideo');
     const btn = document.getElementById('heroVideoToggle');
     if(!video || !btn) return;
-    const pauseIcon = btn.querySelector('.icon-pause');
-    const playIcon = btn.querySelector('.icon-play');
     function setState(playing){
-      pauseIcon.style.display = playing ? '' : 'none';
-      playIcon.style.display = playing ? 'none' : '';
       btn.setAttribute('aria-pressed', String(!playing));
       btn.setAttribute('aria-label', playing ? btn.dataset.pauseLabel : btn.dataset.playLabel);
     }

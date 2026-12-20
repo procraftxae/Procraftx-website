@@ -197,6 +197,10 @@
   }
   .hero-video-toggle:hover{background:rgba(10,10,8,0.7);}
   .hero-video-toggle svg{width:16px;height:16px;}
+  /* icon swap lives here: the CSP blocks inline style attributes */
+  .hero-video-toggle .icon-play,
+  .hero-video-toggle[aria-pressed="true"] .icon-pause{display:none;}
+  .hero-video-toggle[aria-pressed="true"] .icon-play{display:block;}
   html[dir="rtl"] .hero-video-toggle{right:auto;left:24px;}
 
   /* full-size hero video reused on every non-homepage page (detail, faq,
